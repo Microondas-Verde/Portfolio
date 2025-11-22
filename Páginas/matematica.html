@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática - Meu Portfólio</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Matemática</h1>
+        <nav>
+            <a href="../index.php">Início</a>
+            <a href="ti.html">T.I.</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="natureza.html">Natureza</a>
+            <a href="linguagens.html">Linguagens</a> 
+        </nav>
+    </header>
+
+    <main>
+        <!-- ÁLGEBRA -->
+        <section>
+            <h2>Álgebra</h2>
+            <p>Estudos sobre estruturas, relações e quantidades através de símbolos e variáveis.</p>
+            
+            <!-- Card Expansível - Conjuntos Numéricos -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="conjuntosCard">
+                    <h3>Conjuntos Numéricos</h3>
+                    <p class="preview-text">Estudo dos conjuntos naturais, inteiros, racionais, irracionais e reais com operações e propriedades.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/conjuntos-numericos.png" alt="Conjuntos Numéricos" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Hierarquia dos Conjuntos Numéricos</h4>
+                            <p>Os conjuntos numéricos formam uma estrutura hierárquica onde cada conjunto contém o anterior e acrescenta novos elementos para resolver problemas matemáticos cada vez mais complexos. Essa organização permite compreender as propriedades e relações entre os diferentes tipos de números.</p>
+                            
+                            <h4>Conjunto dos Números Naturais (ℕ)</h4>
+                            <ul>
+                                <li><strong>Definição:</strong> ℕ = {0, 1, 2, 3, 4, ...}</li>
+                                <li><strong>Origem:</strong> Surgiu da necessidade de contar objetos</li>
+                                <li><strong>Propriedades:</strong> Fechado para adição e multiplicação</li>
+                                <li><strong>Limitações:</strong> Não possui números negativos nem frações</li>
+                                <li><strong>Aplicações:</strong> Contagem, ordenação, códigos numéricos</li>
+                            </ul>
+                            
+                            <h4>Conjunto dos Números Inteiros (ℤ)</h4>
+                            <p><strong>Definição:</strong> ℤ = {..., -3, -2, -1, 0, 1, 2, 3, ...}</p>
+                            <p><strong>Expansão:</strong> Inclui os números negativos</p>
+                            <p><strong>Propriedades:</strong> Fechado para adição, subtração e multiplicação</p>
+                            <p><strong>Subconjuntos:</strong> ℤ⁺ (positivos), ℤ⁻ (negativos), ℤ* (não nulos)</p>
+                            <p><strong>Aplicações:</strong> Temperaturas abaixo de zero, débitos, andares subterrâneos</p>
+                            
+                            <h4>Conjunto dos Números Racionais (ℚ)</h4>
+                            <p><strong>Definição:</strong> ℚ = {a/b | a ∈ ℤ, b ∈ ℤ*}</p>
+                            <p><strong>Característica:</strong> Podem ser escritos como fração</p>
+                            <p><strong>Representação:</strong> Frações, decimais finitos ou decimais infinitos periódicos</p>
+                            <p><strong>Propriedades:</strong> Fechado para as quatro operações básicas</p>
+                            <p><strong>Aplicações:</strong> Medições, divisões, porcentagens, probabilidades</p>
+                            
+                            <h4>Conjunto dos Números Irracionais (𝕀)</h4>
+                            <p><strong>Definição:</strong> Números que não podem ser escritos como fração</p>
+                            <p><strong>Exemplos:</strong> √2, π, e, φ (número de ouro)</p>
+                            <p><strong>Representação:</strong> Decimais infinitos e não periódicos</p>
+                            <p><strong>Descoberta:</strong> Escola pitagórica descobriu a irracionalidade de √2</p>
+                            <p><strong>Aplicações:</strong> Geometria, cálculo, fenômenos naturais</p>
+                            
+                            <h4>Conjunto dos Números Reais (ℝ)</h4>
+                            <p><strong>Definição:</strong> ℝ = ℚ ∪ 𝕀</p>
+                            <p><strong>Propriedade Fundamental:</strong> Completude - não há "buracos" na reta real</p>
+                            <p><strong>Representação:</strong> Reta numérica contínua</p>
+                            <p><strong>Operações:</strong> Fechado para todas as operações básicas (exceto divisão por zero)</p>
+                            <p><strong>Aplicações:</strong> Todas as áreas da matemática aplicada e ciências</p>
+                            
+                            <h4>Diagramas de Venn e Operações</h4>
+                            <p><strong>União (A ∪ B):</strong> Elementos que pertencem a A ou a B</p>
+                            <p><strong>Interseção (A ∩ B):</strong> Elementos que pertencem a A e a B</p>
+                            <p><strong>Diferença (A - B):</strong> Elementos que pertencem a A mas não a B</p>
+                            <p><strong>Complementar (Aᶜ):</strong> Elementos que não pertencem a A</p>
+                            <p><strong>Propriedades:</strong> Comutativa, associativa, distributiva, leis de De Morgan</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Funções -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="funcoesCard">
+                    <h3>Funções do 1º Grau</h3>
+                    <p class="preview-text">Análise de funções afins, construção de gráficos e aplicações em problemas do cotidiano.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/funcao-primeiro-grau.webp" alt="Funções do 1º Grau" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Conceito de Função</h4>
+                            <p>Uma função é uma relação entre dois conjuntos onde cada elemento do primeiro conjunto (domínio) está associado a um único elemento do segundo conjunto (contradomínio). Na função do 1º grau, essa relação é expressa por uma equação polinomial de grau 1, representando uma variação linear entre as variáveis.</p>
+                            
+                            <h4>Definição Formal</h4>
+                            <ul>
+                                <li><strong>Forma Geral:</strong> f(x) = ax + b, onde a ≠ 0</li>
+                                <li><strong>Coeficiente Angular (a):</strong> Taxa de variação da função</li>
+                                <li><strong>Coeficiente Linear (b):</strong> Ponto onde a reta corta o eixo y</li>
+                                <li><strong>Domínio:</strong> ℝ (todos os números reais)</li>
+                                <li><strong>Imagem:</strong> ℝ (todos os números reais)</li>
+                            </ul>
+                            
+                            <h4>Classificação das Funções Afins</h4>
+                            <p><strong>Função Linear:</strong> f(x) = ax (b = 0) - passa pela origem</p>
+                            <p><strong>Função Constante:</strong> f(x) = b (a = 0) - reta horizontal</p>
+                            <p><strong>Função Identidade:</strong> f(x) = x (a = 1, b = 0) - bissetriz dos quadrantes ímpares</p>
+                            <p><strong>Função Crescente:</strong> a > 0 - inclinação positiva</p>
+                            <p><strong>Função Decrescente:</strong> a < 0 - inclinação negativa</p>
+                            
+                            <h4>Análise Gráfica</h4>
+                            <p><strong>Raiz ou Zero da Função:</strong> Ponto onde f(x) = 0 → x = -b/a</p>
+                            <p><strong>Intersecção com Eixo Y:</strong> Ponto (0, b)</p>
+                            <p><strong>Coeficiente Angular:</strong> a = Δy/Δx = (y₂ - y₁)/(x₂ - x₁)</p>
+                            <p><strong>Monotonicidade:</strong> Crescente se a > 0, decrescente se a < 0</p>
+                            <p><strong>Sinal da Função:</strong> f(x) > 0 para x > -b/a (se a > 0) ou x < -b/a (se a < 0)</p>
+                            
+                            <h4>Métodos de Construção</h4>
+                            <p><strong>Por Dois Pontos:</strong> Determinar a equação dados dois pontos (x₁,y₁) e (x₂,y₂)</p>
+                            <p><strong>Tabela de Valores:</strong> Atribuir valores a x e calcular f(x)</p>
+                            <p><strong>Coeficientes:</strong> Usar a e b diretamente para traçar a reta</p>
+                            <p><strong>Software Gráfico:</strong> GeoGebra, Desmos, calculadoras gráficas</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Economia:</strong> Custo fixo + custo variável → C(x) = ax + b</p>
+                            <p><strong>Física:</strong> Movimento uniforme → s = s₀ + vt</p>
+                            <p><strong>Química:</strong> Diluição de soluções</p>
+                            <p><strong>Geografia:</strong> Variação de temperatura com altitude</p>
+                            <p><strong>Programação:</strong> Algoritmos com crescimento linear</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Progressões -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="progressoesCard">
+                    <h3>Progressões Aritméticas e Geométricas</h3>
+                    <p class="preview-text">Análise de sequências numéricas, cálculo de termos e soma de progressões.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/progressao.png" alt="Progressões" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Sequências Numéricas</h4>
+                            <p>Uma sequência numérica é uma lista ordenada de números que seguem um padrão específico. As progressões aritméticas e geométricas são tipos especiais de sequências que possuem propriedades matemáticas importantes e diversas aplicações em matemática, física, economia e computação.</p>
+                            
+                            <h4>Progressão Aritmética (PA)</h4>
+                            <ul>
+                                <li><strong>Definição:</strong> Sequência onde a diferença entre termos consecutivos é constante</li>
+                                <li><strong>Razão (r):</strong> r = aₙ - aₙ₋₁</li>
+                                <li><strong>Termo Geral:</strong> aₙ = a₁ + (n - 1)·r</li>
+                                <li><strong>Soma dos n primeiros termos:</strong> Sₙ = (a₁ + aₙ)·n/2</li>
+                                <li><strong>Propriedades:</strong> Média aritmética, termos equidistantes</li>
+                            </ul>
+                            
+                            <h4>Classificação das PAs</h4>
+                            <p><strong>Crescente:</strong> r > 0 → termos aumentam</p>
+                            <p><strong>Decrescente:</strong> r < 0 → termos diminuem</p>
+                            <p><strong>Constante:</strong> r = 0 → todos os termos iguais</p>
+                            <p><strong>Finita:</strong> Número limitado de termos</p>
+                            <p><strong>Infinita:</strong> Número ilimitado de termos</p>
+                            
+                            <h4>Progressão Geométrica (PG)</h4>
+                            <p><strong>Definição:</strong> Sequência onde o quociente entre termos consecutivos é constante</p>
+                            <p><strong>Razão (q):</strong> q = aₙ / aₙ₋₁</p>
+                            <p><strong>Termo Geral:</strong> aₙ = a₁ · qⁿ⁻¹</p>
+                            <p><strong>Soma dos n primeiros termos:</strong> Sₙ = a₁·(qⁿ - 1)/(q - 1) para q ≠ 1</p>
+                            <p><strong>Soma da PG infinita:</strong> S = a₁/(1 - q) para |q| < 1</p>
+                            
+                            <h4>Classificação das PGs</h4>
+                            <p><strong>Crescente:</strong> a₁ > 0 e q > 1 ou a₁ < 0 e 0 < q < 1</p>
+                            <p><strong>Decrescente:</strong> a₁ > 0 e 0 < q < 1 ou a₁ < 0 e q > 1</p>
+                            <p><strong>Alternante:</strong> q < 0 → termos alternam sinal</p>
+                            <p><strong>Constante:</strong> q = 1 → todos os termos iguais</p>
+                            <p><strong>Estacionária:</strong> a partir de certo termo, todos são zero</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>PA - Juros Simples:</strong> Montante cresce linearmente</p>
+                            <p><strong>PG - Juros Compostos:</strong> Montante cresce exponencialmente</p>
+                            <p><strong>PA - Escadas e Degraus:</strong> Alturas uniformemente variadas</p>
+                            <p><strong>PG - Divisão Celular:</strong> População dobra a cada ciclo</p>
+                            <p><strong>PA - Programação de Pagamentos:</strong> Parcelas constantes</p>
+                            <p><strong>PG - Decaimento Radioativo:</strong> Meia-vida de elementos</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GEOMETRIA -->
+        <section>
+            <h2>Geometria</h2>
+            <p>Estudos sobre formas, espaços, propriedades e medidas de figuras geométricas.</p>
+            
+            <!-- Card Expansível - Geometria Plana -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="geometriaPlanaCard">
+                    <h3>Geometria Plana - Triângulos</h3>
+                    <p class="preview-text">Estudo das propriedades dos triângulos, teorema de Pitágoras e relações métricas.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/triangulos.jpg" alt="Triângulos" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O Triângulo na Geometria</h4>
+                            <p>O triângulo é o polígono mais simples e um dos mais importantes na geometria. Com apenas três lados e três ângulos, ele possui propriedades fundamentais que são a base para o estudo de figuras mais complexas. A palavra "triângulo" vem do latim "triangulum" (tri = três, angulum = ângulo).</p>
+                            
+                            <h4>Classificação dos Triângulos</h4>
+                            <ul>
+                                <li><strong>Quanto aos Lados:</strong>
+                                    <ul>
+                                        <li>Equilátero: três lados iguais</li>
+                                        <li>Isósceles: dois lados iguais</li>
+                                        <li>Escaleno: três lados diferentes</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Quanto aos Ângulos:</strong>
+                                    <ul>
+                                        <li>Acutângulo: três ângulos agudos (< 90°)</li>
+                                        <li>Retângulo: um ângulo reto (= 90°)</li>
+                                        <li>Obtusângulo: um ângulo obtuso (> 90°)</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            
+                            <h4>Elementos do Triângulo</h4>
+                            <p><strong>Vértices:</strong> Pontos A, B, C onde os lados se encontram</p>
+                            <p><strong>Lados:</strong> Segmentos AB, BC, CA</p>
+                            <p><strong>Ângulos Internos:</strong> ∠A, ∠B, ∠C - soma sempre 180°</p>
+                            <p><strong>Ângulos Externos:</strong> Suplementares aos internos adjacentes</p>
+                            <p><strong>Altura:</strong> Segmento perpendicular de um vértice ao lado oposto</p>
+                            <p><strong>Mediana:</strong> Segmento que une vértice ao ponto médio do lado oposto</p>
+                            <p><strong>Bissetriz:</strong> Segmento que divide um ângulo em dois iguais</p>
+                            
+                            <h4>Teorema de Pitágoras</h4>
+                            <p><strong>Enunciado:</strong> Em todo triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos</p>
+                            <p><strong>Fórmula:</strong> a² = b² + c², onde a é hipotenusa, b e c são catetos</p>
+                            <p><strong>Demonstração:</strong> Atribuída a Pitágoras (século VI a.C.), mas conhecida por outras civilizações</p>
+                            <p><strong>Aplicações:</strong> Cálculo de distâncias, construção civil, navegação</p>
+                            <p><strong>Triplas Pitagóricas:</strong> (3,4,5), (5,12,13), (7,24,25), (8,15,17)</p>
+                            
+                            <h4>Relações Métricas no Triângulo Retângulo</h4>
+                            <p><strong>Altura (h):</strong> h² = m·n</p>
+                            <p><strong>Cateto (b):</strong> b² = a·n</p>
+                            <p><strong>Cateto (c):</strong> c² = a·m</p>
+                            <p><strong>Hipotenusa (a):</strong> a = m + n</p>
+                            <p><strong>Área:</strong> A = (b·c)/2 ou A = (a·h)/2</p>
+                            
+                            <h4>Congruência de Triângulos</h4>
+                            <p><strong>Casos LAL:</strong> Lado-Ângulo-Lado</p>
+                            <p><strong>Casos ALA:</strong> Ângulo-Lado-Ângulo</p>
+                            <p><strong>Casos LLL:</strong> Lado-Lado-Lado</p>
+                            <p><strong>Casos LAAO:</strong> Lado-Ângulo-Ângulo Oposto</p>
+                            <p><strong>Aplicação:</strong> Demonstrações geométricas, construções exatas</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Trigonometria -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="trigonometriaCard">
+                    <h3>Trigonometria no Círculo</h3>
+                    <p class="preview-text">Estudo das funções trigonométricas, identidades e equações trigonométricas.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/trigonometria.webp" alt="Trigonometria" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Trigonometria no Círculo Unitário</h4>
+                            <p>A trigonometria no círculo estende os conceitos do triângulo retângulo para todos os ângulos, permitindo o estudo de fenômenos periódicos e oscilatórios. O círculo unitário (raio = 1) é a ferramenta fundamental para definir as funções trigonométricas para qualquer ângulo, positivo ou negativo.</p>
+                            
+                            <h4>Círculo Trigonométrico</h4>
+                            <ul>
+                                <li><strong>Raio:</strong> 1 unidade</li>
+                                <li><strong>Centro:</strong> Origem (0,0) do plano cartesiano</li>
+                                <li><strong>Arcos:</strong> Medidos em radianos ou graus</li>
+                                <li><strong>Quadrantes:</strong> I (0°-90°), II (90°-180°), III (180°-270°), IV (270°-360°)</li>
+                                <li><strong>Eixos:</strong> Eixo dos cossenos (horizontal), eixo dos senos (vertical)</li>
+                            </ul>
+                            
+                            <h4>Funções Trigonométricas</h4>
+                            <p><strong>Seno (sen θ):</strong> Coordenada y do ponto no círculo unitário</p>
+                            <p><strong>Cosseno (cos θ):</strong> Coordenada x do ponto no círculo unitário</p>
+                            <p><strong>Tangente (tg θ):</strong> sen θ / cos θ (para cos θ ≠ 0)</p>
+                            <p><strong>Cotangente (cotg θ):</strong> cos θ / sen θ</p>
+                            <p><strong>Secante (sec θ):</strong> 1 / cos θ</p>
+                            <p><strong>Cossecante (cossec θ):</strong> 1 / sen θ</p>
+                            
+                            <h4>Relações Fundamentais</h4>
+                            <p><strong>Relação 1:</strong> sen²θ + cos²θ = 1</p>
+                            <p><strong>Relação 2:</strong> tg θ = sen θ / cos θ</p>
+                            <p><strong>Relação 3:</strong> 1 + tg²θ = sec²θ</p>
+                            <p><strong>Relação 4:</strong> 1 + cotg²θ = cossec²θ</p>
+                            <p><strong>Arcos Complementares:</strong> sen(90°-θ) = cos θ, cos(90°-θ) = sen θ</p>
+                            
+                            <h4>Arcos Notáveis</h4>
+                            <table>
+                                <tr>
+                                    <th>Ângulo</th>
+                                    <th>sen</th>
+                                    <th>cos</th>
+                                    <th>tg</th>
+                                </tr>
+                                <tr>
+                                    <td>0°</td>
+                                    <td>0</td>
+                                    <td>1</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td>30°</td>
+                                    <td>1/2</td>
+                                    <td>√3/2</td>
+                                    <td>√3/3</td>
+                                </tr>
+                                <tr>
+                                    <td>45°</td>
+                                    <td>√2/2</td>
+                                    <td>√2/2</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td>60°</td>
+                                    <td>√3/2</td>
+                                    <td>1/2</td>
+                                    <td>√3</td>
+                                </tr>
+                                <tr>
+                                    <td>90°</td>
+                                    <td>1</td>
+                                    <td>0</td>
+                                    <td>∄</td>
+                                </tr>
+                            </table>
+                            
+                            <h4>Transformações Trigonométricas</h4>
+                            <p><strong>Adição:</strong> sen(a+b) = sen a·cos b + cos a·sen b</p>
+                            <p><strong>Subtração:</strong> sen(a-b) = sen a·cos b - cos a·sen b</p>
+                            <p><strong>Duplicação:</strong> sen(2a) = 2·sen a·cos a</p>
+                            <p><strong>Arco Metade:</strong> sen²(a/2) = (1 - cos a)/2</p>
+                            <p><strong>Lei dos Senos:</strong> a/sen A = b/sen B = c/sen C = 2R</p>
+                            <p><strong>Lei dos Cossenos:</strong> a² = b² + c² - 2bc·cos A</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Geometria Analítica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="geometriaAnaliticaCard">
+                    <h3>Geometria Analítica - Retas</h3>
+                    <p class="preview-text">Análise de retas no plano cartesiano, coeficiente angular e equações da reta.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/analitica.png" alt="Geometria Analítica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Fundamentos da Geometria Analítica</h4>
+                            <p>A Geometria Analítica, criada por René Descartes no século XVII, une a álgebra e a geometria através do sistema de coordenadas cartesianas. Ela permite representar figuras geométricas por equações e resolver problemas geométricos usando métodos algébricos, estabelecendo uma ponte entre duas áreas fundamentais da matemática.</p>
+                            
+                            <h4>Sistema de Coordenadas Cartesianas</h4>
+                            <ul>
+                                <li><strong>Plano Cartesiano:</strong> Formado por dois eixos perpendiculares</li>
+                                <li><strong>Eixo X (Abscissas):</strong> Horizontal</li>
+                                <li><strong>Eixo Y (Ordenadas):</strong> Vertical</li>
+                                <li><strong>Origem:</strong> Ponto (0,0) de intersecção dos eixos</li>
+                                <li><strong>Quadrantes:</strong> Quatro regiões determinadas pelos eixos</li>
+                                <li><strong>Coordenadas:</strong> Par ordenado (x,y) que localiza um ponto</li>
+                            </ul>
+                            
+                            <h4>Equações da Reta</h4>
+                            <p><strong>Equação Geral:</strong> Ax + By + C = 0</p>
+                            <p><strong>Equação Reduzida:</strong> y = mx + n (m = coeficiente angular, n = coeficiente linear)</p>
+                            <p><strong>Equação Segmentária:</strong> x/p + y/q = 1 (p e q são interceptos)</p>
+                            <p><strong>Equação Paramétrica:</strong> x = x₀ + at, y = y₀ + bt</p>
+                            <p><strong>Equação por Dois Pontos:</strong> (y - y₁)/(y₂ - y₁) = (x - x₁)/(x₂ - x₁)</p>
+                            
+                            <h4>Coeficiente Angular (Declividade)</h4>
+                            <p><strong>Definição:</strong> m = Δy/Δx = (y₂ - y₁)/(x₂ - x₁)</p>
+                            <p><strong>Interpretação:</strong> Tangente do ângulo de inclinação da reta</p>
+                            <p><strong>Classificação:</strong>
+                                <ul>
+                                    <li>m > 0: reta crescente</li>
+                                    <li>m < 0: reta decrescente</li>
+                                    <li>m = 0: reta horizontal</li>
+                                    <li>m indefinido: reta vertical</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Posição Relativa entre Retas</h4>
+                            <p><strong>Concorrentes:</strong> Se interceptam em um ponto</p>
+                            <p><strong>Paralelas:</strong> Mesmo coeficiente angular, não se interceptam</p>
+                            <p><strong>Coincidentes:</strong> Todos os pontos em comum</p>
+                            <p><strong>Perpendiculares:</strong> m₁ · m₂ = -1</p>
+                            <p><strong>Ângulo entre Retas:</strong> tg θ = |(m₂ - m₁)/(1 + m₁·m₂)|</p>
+                            
+                            <h4>Distâncias e Áreas</h4>
+                            <p><strong>Distância entre Dois Pontos:</strong> d = √[(x₂ - x₁)² + (y₂ - y₁)²]</p>
+                            <p><strong>Distância de Ponto à Reta:</strong> d = |Ax₀ + By₀ + C|/√(A² + B²)</p>
+                            <p><strong>Ponto Médio:</strong> M = ((x₁ + x₂)/2, (y₁ + y₂)/2)</p>
+                            <p><strong>Área do Triângulo:</strong> A = |D|/2, onde D é o determinante das coordenadas</p>
+                            
+                            <h4>Aplicações</h4>
+                            <p><strong>Programação:</strong> Gráficos computacionais, jogos</p>
+                            <p><strong>Engenharia:</strong> Projetos de construção, traçados</p>
+                            <p><strong>Física:</strong> Trajetórias, vetores, movimento</p>
+                            <p><strong>Economia:</strong> Análise de tendências, regressão linear</p>
+                            <p><strong>Cartografia:</strong> Sistemas de coordenadas, GPS</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MATEMÁTICA AVANÇADA -->
+        <section>
+            <h2>Matemática Avançada</h2>
+            <p>Conceitos matemáticos mais complexos e suas aplicações em problemas do mundo real.</p>
+            
+            <!-- Card Expansível - Geometria Espacial -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="geometriaEspacialCard">
+                    <h3>Geometria Espacial - Sólidos Geométricos</h3>
+                    <p class="preview-text">Construção de sólidos geométricos e cálculo de áreas e volumes de figuras tridimensionais.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/geometria.png" alt="Geometria Espacial" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Introdução à Geometria Espacial</h4>
+                            <p>A Geometria Espacial estuda as figuras no espaço tridimensional, extendendo os conceitos da geometria plana. Ela lida com sólidos geométricos, suas propriedades, relações espaciais e medidas. Esta área é fundamental para arquitetura, engenharia, design e muitas outras disciplinas que envolvem objetos tridimensionais.</p>
+                            
+                            <h4>Elementos Fundamentais</h4>
+                            <ul>
+                                <li><strong>Ponto:</strong> Posição no espaço, sem dimensões</li>
+                                <li><strong>Reta:</strong> Conjunto infinito de pontos, uma dimensão</li>
+                                <li><strong>Plano:</strong> Superfície plana infinita, duas dimensões</li>
+                                <li><strong>Espaço:</strong> Conjunto de todos os pontos, três dimensões</li>
+                                <li><strong>Posições Relativas:</strong> Paralelismo, perpendicularidade, concorrência</li>
+                            </ul>
+                            
+                            <h4>Poliedros</h4>
+                            <p><strong>Definição:</strong> Sólidos limitados por faces planas poligonais</p>
+                            <p><strong>Elementos:</strong> Vértices, arestas, faces</p>
+                            <p><strong>Relação de Euler:</strong> V - A + F = 2 (para poliedros convexos)</p>
+                            <p><strong>Poliedros de Platão:</strong> Tetraedro, hexaedro, octaedro, dodecaedro, icosaedro</p>
+                            <p><strong>Prismas:</strong> Duas bases paralelas e congruentes, faces laterais paralelogramos</p>
+                            <p><strong>Pirâmides:</strong> Uma base poligonal, faces laterais triangulares que se encontram no ápice</p>
+                            
+                            <h4>Corpos Redondos</h4>
+                            <p><strong>Cilindro:</strong> Duas bases circulares paralelas, superfície lateral retangular</p>
+                            <p><strong>Cone:</strong> Base circular, superfície lateral cônica</p>
+                            <p><strong>Esfera:</strong> Todos os pontos equidistantes do centro</p>
+                            <p><strong>Troncos:</strong> Partes de cones ou pirâmides entre duas seções paralelas</p>
+                            
+                            <h4>Fórmulas de Área e Volume</h4>
+                            <table>
+                                <tr>
+                                    <th>Sólido</th>
+                                    <th>Área Total</th>
+                                    <th>Volume</th>
+                                </tr>
+                                <tr>
+                                    <td>Cubo</td>
+                                    <td>6a²</td>
+                                    <td>a³</td>
+                                </tr>
+                                <tr>
+                                    <td>Paralelepípedo</td>
+                                    <td>2(ab + ac + bc)</td>
+                                    <td>a·b·c</td>
+                                </tr>
+                                <tr>
+                                    <td>Prisma</td>
+                                    <td>2Aᵦ + Aₗ</td>
+                                    <td>Aᵦ·h</td>
+                                </tr>
+                                <tr>
+                                    <td>Pirâmide</td>
+                                    <td>Aᵦ + Aₗ</td>
+                                    <td>(Aᵦ·h)/3</td>
+                                </tr>
+                                <tr>
+                                    <td>Cilindro</td>
+                                    <td>2πr(h + r)</td>
+                                    <td>πr²h</td>
+                                </tr>
+                                <tr>
+                                    <td>Cone</td>
+                                    <td>πr(g + r)</td>
+                                    <td>(πr²h)/3</td>
+                                </tr>
+                                <tr>
+                                    <td>Esfera</td>
+                                    <td>4πr²</td>
+                                    <td>(4πr³)/3</td>
+                                </tr>
+                            </table>
+                            
+                            <h4>Seções Planas</h4>
+                            <p><strong>Definição:</strong> Interseção de um sólido com um plano</p>
+                            <p><strong>Seção Transversal:</strong> Perpendicular ao eixo do sólido</p>
+                            <p><strong>Seção Meridiana:</strong> Contém o eixo do sólido</p>
+                            <p><strong>Aplicações:</strong> Tomografia, engenharia, arquitetura</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Arquitetura:</strong> Cálculo de materiais, projetos estruturais</p>
+                            <p><strong>Engenharia:</strong> Dimensionamento de tanques, tubulações</p>
+                            <p><strong>Design:</strong> Modelagem 3D, produtos industriais</p>
+                            <p><strong>Medicina:</strong> Volumetria de órgãos, dosagem de medicamentos</p>
+                            <p><strong>Logística:</strong> Otimização de espaço em contêineres</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Análise Combinatória -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="analiseCombinatoriaCard">
+                    <h3>Análise Combinatória e Probabilidade</h3>
+                    <p class="preview-text">Resolução de problemas envolvendo princípios de contagem e cálculo de probabilidades.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/permutacao.jpeg" alt="Análise Combinatória" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Introdução à Análise Combinatória</h4>
+                            <p>A Análise Combinatória é o ramo da matemática que estuda métodos sistemáticos para contar e organizar elementos de conjuntos finitos. Ela fornece ferramentas para resolver problemas de contagem sem precisar enumerar todas as possibilidades, sendo fundamental para probabilidade, estatística, ciência da computação e muitas outras áreas.</p>
+                            
+                            <h4>Princípios Fundamentais</h4>
+                            <ul>
+                                <li><strong>Princípio Aditivo:</strong> Se A tem m elementos e B tem n elementos (disjuntos), então A ∪ B tem m + n elementos</li>
+                                <li><strong>Princípio Multiplicativo:</strong> Se uma decisão D₁ pode ser tomada de m maneiras e D₂ de n maneiras (independentes), então o par (D₁, D₂) pode ser tomado de m × n maneiras</li>
+                                <li><strong>Princípio da Casa dos Pombos:</strong> Se n+1 pombos são colocados em n casas, pelo menos uma casa terá mais de um pombo</li>
+                            </ul>
+                            
+                            <h4>Agrupamentos Simples</h4>
+                            <p><strong>Permutação Simples (Pₙ):</strong> Arranjo de n elementos distintos em n posições → Pₙ = n!</p>
+                            <p><strong>Arranjo Simples (Aₙ,ₚ):</strong> Ordenação de p elementos distintos escolhidos entre n → Aₙ,ₚ = n!/(n-p)!</p>
+                            <p><strong>Combinação Simples (Cₙ,ₚ):</strong> Seleção de p elementos distintos entre n, sem ordem → Cₙ,ₚ = n!/[p!(n-p)!]</p>
+                            <p><strong>Números Binomiais:</strong> Cₙ,ₚ = (ⁿₚ) - coeficientes do binômio de Newton</p>
+                            
+                            <h4>Agrupamentos com Repetição</h4>
+                            <p><strong>Permutação com Repetição:</strong> Pₙ^(α,β,...) = n!/(α!·β!·...)</p>
+                            <p><strong>Arranjo com Repetição:</strong> ARₙ,ₚ = nᵖ</p>
+                            <p><strong>Combinação com Repetição:</strong> CRₙ,ₚ = Cₙ₊ₚ₋₁,ₚ</p>
+                            <p><strong>Permutação Circular:</strong> PCₙ = (n-1)!</p>
+                            
+                            <h4>Introdução à Probabilidade</h4>
+                            <p><strong>Espaço Amostral (Ω):</strong> Conjunto de todos os resultados possíveis</p>
+                            <p><strong>Evento (E):</strong> Subconjunto do espaço amostral</p>
+                            <p><strong>Probabilidade Clássica:</strong> P(E) = n(E)/n(Ω)</p>
+                            <p><strong>Axiomas de Probabilidade:</strong>
+                                <ul>
+                                    <li>0 ≤ P(E) ≤ 1</li>
+                                    <li>P(Ω) = 1</li>
+                                    <li>P(A ∪ B) = P(A) + P(B) se A ∩ B = ∅</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Probabilidade Condicional e Independência</h4>
+                            <p><strong>Probabilidade Condicional:</strong> P(A|B) = P(A ∩ B)/P(B)</p>
+                            <p><strong>Eventos Independentes:</strong> P(A ∩ B) = P(A)·P(B)</p>
+                            <p><strong>Teorema de Bayes:</strong> P(A|B) = [P(B|A)·P(A)]/P(B)</p>
+                            <p><strong>Lei da Probabilidade Total:</strong> P(B) = Σ P(B|Aᵢ)·P(Aᵢ)</p>
+                            
+                            <h4>Aplicações</h4>
+                            <p><strong>Jogos:</strong> Probabilidade em dados, cartas, loterias</p>
+                            <p><strong>Genética:</strong> Herança de características, cruzamentos</p>
+                            <p><strong>Estatística:</strong> Amostragem, inferência</p>
+                            <p><strong>Computação:</strong> Algoritmos probabilísticos, criptografia</p>
+                            <p><strong>Economia:</strong> Risco, tomada de decisão, seguros</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Funções Avançadas -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="funcoesAvancadasCard">
+                    <h3>Funções e Gráficos</h3>
+                    <p class="preview-text">Estudo das funções polinomiais, exponenciais e logarítmicas com representação gráfica.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/graficos.webp" alt="Funções Avançadas" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Funções Polinomiais</h4>
+                            <p>As funções polinomiais são expressas por polinômios e incluem desde as funções lineares e quadráticas até polinômios de grau superior. Cada tipo possui características gráficas específicas e aplicações em diversas áreas da matemática e ciências.</p>
+                            
+                            <h4>Função Quadrática (2º Grau)</h4>
+                            <ul>
+                                <li><strong>Forma Geral:</strong> f(x) = ax² + bx + c, a ≠ 0</li>
+                                <li><strong>Gráfico:</strong> Parábola com concavidade para cima (a > 0) ou baixo (a < 0)</li>
+                                <li><strong>Vértice:</strong> V = (-b/2a, -Δ/4a)</li>
+                                <li><strong>Raízes:</strong> x = [-b ± √Δ]/2a, Δ = b² - 4ac</li>
+                                <li><strong>Forma Canônica:</strong> f(x) = a(x - xᵥ)² + yᵥ</li>
+                                <li><strong>Aplicações:</strong> Lançamento de projéteis, otimização, economia</li>
+                            </ul>
+                            
+                            <h4>Função Exponencial</h4>
+                            <p><strong>Definição:</strong> f(x) = aˣ, a > 0 e a ≠ 1</p>
+                            <p><strong>Propriedades:</strong>
+                                <ul>
+                                    <li>Domínio: ℝ</li>
+                                    <li>Imagem: ℝ⁺</li>
+                                    <li>Contínua e injetora</li>
+                                    <li>aˣ·aʸ = aˣ⁺ʸ</li>
+                                    <li>(aˣ)ʸ = aˣʸ</li>
+                                </ul>
+                            </p>
+                            <p><strong>Crescimento:</strong> Crescente se a > 1, decrescente se 0 < a < 1</p>
+                            <p><strong>Número de Euler (e):</strong> Base natural ≈ 2,71828</p>
+                            <p><strong>Aplicações:</strong> Juros compostos, crescimento populacional, decaimento radioativo</p>
+                            
+                            <h4>Função Logarítmica</h4>
+                            <p><strong>Definição:</strong> f(x) = logₐ x, inversa da exponencial</p>
+                            <p><strong>Propriedades:</strong>
+                                <ul>
+                                    <li>Domínio: ℝ⁺</li>
+                                    <li>Imagem: ℝ</li>
+                                    <li>logₐ(xy) = logₐ x + logₐ y</li>
+                                    <li>logₐ(x/y) = logₐ x - logₐ y</li>
+                                    <li>logₐ xʸ = y·logₐ x</li>
+                                    <li>Mudança de base: logₐ b = logₙ b / logₙ a</li>
+                                </ul>
+                            </p>
+                            <p><strong>Logaritmos Especiais:</strong>
+                                <ul>
+                                    <li>Logaritmo natural: ln x = logₑ x</li>
+                                    <li>Logaritmo decimal: log x = log₁₀ x</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Análise de Gráficos</h4>
+                            <p><strong>Domínio e Imagem:</strong> Valores de x e y possíveis</p>
+                            <p><strong>Raízes:</strong> Pontos onde f(x) = 0</p>
+                            <p><strong>Intersecção com Eixos:</strong> (0, f(0)) e raízes</p>
+                            <p><strong>Assíntotas:</strong> Retas que o gráfico se aproxima infinitamente</p>
+                            <p><strong>Crescimento/Decrescimento:</strong> Analisando a derivada primeira</p>
+                            <p><strong>Concavidade:</strong> Analisando a derivada segunda</p>
+                            
+                            <h4>Transformações de Gráficos</h4>
+                            <p><strong>Translação Vertical:</strong> f(x) + k</p>
+                            <p><strong>Translação Horizontal:</strong> f(x + h)</p>
+                            <p><strong>Reflexão:</strong> -f(x) (eixo x) ou f(-x) (eixo y)</p>
+                            <p><strong>Dilatação/Contração:</strong> a·f(x) (vertical) ou f(bx) (horizontal)</p>
+                            
+                            <h4>Aplicações Interdisciplinares</h4>
+                            <p><strong>Física:</strong> Movimento uniformemente variado (quadrática)</p>
+                            <p><strong>Química:</strong> pH (logarítmica), meia-vida (exponencial)</p>
+                            <p><strong>Biologia:</strong> Crescimento bacteriano (exponencial)</p>
+                            <p><strong>Economia:</strong> Juros compostos (exponencial), escala Richter (logarítmica)</p>
+                            <p><strong>Computação:</strong> Complexidade de algoritmos (logarítmica)</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Portfólio - Desenvolvido por Arthur Molina</p>
+    </footer>
+
+    <script src="../Script/script.js"></script>
+</body>
+</html>

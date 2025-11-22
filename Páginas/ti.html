@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologia da Informação - Meu Portfólio</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Tecnologia da Informação</h1>
+        <nav>
+            <a href="../index.php">Início</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="natureza.html">Natureza</a>
+            <a href="matematica.html">Matemática</a>
+            <a href="linguagens.html">Linguagens</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- CIBERSEGURANÇA -->
+        <section>
+            <h2>Cibersegurança</h2>
+            <p>Estudos e projetos sobre segurança digital, proteção de dados e práticas de defesa cibernética.</p>
+            
+            <!-- Card Expansível - Fundamentos de Segurança -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="cybersecurityCard">
+                    <h3>Fundamentos de Segurança Digital</h3>
+                    <p class="preview-text">Análise dos principais tipos de ameaças cibernéticas: malware, phishing, ransomware e engenharia social.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/cybersecurity.png" alt="Cibersegurança" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Cibersegurança?</h4>
+                            <p>Cibersegurança é a prática de proteger sistemas computacionais, redes, programas e dados contra ataques digitais maliciosos. Envolve tecnologias, processos e práticas projetadas para defender dispositivos, servidores, redes e informações de acessos não autorizados, modificação, destruição ou interrupção. A cibersegurança é essencial em um mundo cada vez mais conectado, onde dados pessoais e corporativos valem bilhões e ataques cibernéticos crescem exponencialmente.</p>
+                            
+                            <h4>Principais Tipos de Ameaças</h4>
+                            <ul>
+                                <li><strong>Malware:</strong> Software malicioso que inclui vírus, worms, trojans e spyware. Infecta sistemas para roubar dados, danificar arquivos ou controlar dispositivos remotamente.</li>
+                                <li><strong>Ransomware:</strong> Tipo de malware que criptografa arquivos da vítima e exige pagamento (geralmente em criptomoedas) para liberá-los. Ataques como WannaCry causaram bilhões em prejuízos.</li>
+                                <li><strong>Phishing:</strong> Tentativas fraudulentas de obter informações sensíveis (senhas, números de cartão) através de e-mails, mensagens ou sites falsos que se passam por entidades legítimas.</li>
+                                <li><strong>Engenharia Social:</strong> Manipulação psicológica para enganar pessoas a divulgarem informações confidenciais ou realizarem ações que comprometam a segurança.</li>
+                                <li><strong>DDoS (Distributed Denial of Service):</strong> Ataque que sobrecarrega servidores com tráfego massivo, tornando serviços indisponíveis para usuários legítimos.</li>
+                                <li><strong>SQL Injection:</strong> Técnica de inserir código malicioso em consultas SQL para acessar, modificar ou deletar dados de bancos de dados.</li>
+                                <li><strong>Zero-Day Exploits:</strong> Ataques que exploram vulnerabilidades desconhecidas em software antes que patches de segurança sejam disponibilizados.</li>
+                            </ul>
+                            
+                            <h4>Pilares da Segurança da Informação (Tríade CIA)</h4>
+                            <p><strong>Confidencialidade:</strong> Garantir que informações sejam acessíveis apenas por pessoas autorizadas através de criptografia, controle de acesso e autenticação.</p>
+                            <p><strong>Integridade:</strong> Assegurar que dados não sejam alterados ou corrompidos de forma não autorizada, usando checksums, assinaturas digitais e controle de versão.</p>
+                            <p><strong>Disponibilidade:</strong> Manter sistemas e dados acessíveis quando necessário através de redundância, backups e proteção contra ataques DDoS.</p>
+                            
+                            <h4>Técnicas de Proteção</h4>
+                            <p><strong>Firewall:</strong> Barreira que monitora e controla tráfego de rede baseado em regras de segurança predefinidas.</p>
+                            <p><strong>Antivírus e Antimalware:</strong> Software que detecta, previne e remove software malicioso através de análise de assinaturas e comportamento.</p>
+                            <p><strong>VPN (Virtual Private Network):</strong> Cria túnel criptografado para proteger comunicações em redes públicas.</p>
+                            <p><strong>Autenticação Multifator (MFA):</strong> Requer múltiplas formas de verificação (senha + token + biometria) para acessar sistemas.</p>
+                            <p><strong>Penetration Testing:</strong> Testes éticos de invasão para identificar vulnerabilidades antes que hackers maliciosos as explorem.</p>
+                            <p><strong>Segurança de Endpoint:</strong> Proteção de dispositivos finais (laptops, smartphones) contra ameaças através de EDR (Endpoint Detection and Response).</p>
+                            
+                            <h4>Boas Práticas de Segurança</h4>
+                            <ul>
+                                <li>Usar senhas fortes e únicas para cada serviço (mínimo 12 caracteres com letras, números e símbolos)</li>
+                                <li>Manter software e sistemas operacionais sempre atualizados com últimos patches de segurança</li>
+                                <li>Fazer backups regulares de dados importantes em locais separados</li>
+                                <li>Desconfiar de e-mails, links e anexos suspeitos mesmo de remetentes conhecidos</li>
+                                <li>Usar gerenciadores de senha para criar e armazenar credenciais com segurança</li>
+                                <li>Ativar autenticação de dois fatores sempre que disponível</li>
+                                <li>Evitar redes Wi-Fi públicas para transações sensíveis ou usar VPN</li>
+                                <li>Educar-se continuamente sobre novas ameaças e técnicas de proteção</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Criptografia -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="criptografiaCard">
+                    <h3>Criptografia e Proteção de Dados</h3>
+                    <p class="preview-text">Estudo sobre métodos de criptografia simétrica e assimétrica, certificados digitais e SSL/TLS.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/criptografia.jpg" alt="Criptografia" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Criptografia?</h4>
+                            <p>Criptografia é a ciência de codificar informações para que apenas pessoas autorizadas possam acessá-las. Transforma texto legível (plaintext) em texto cifrado (ciphertext) através de algoritmos matemáticos e chaves. É fundamental para proteger comunicações na internet, transações financeiras, dados armazenados e garantir privacidade digital. A palavra vem do grego "kryptós" (oculto) e "gráphein" (escrever).</p>
+                            
+                            <h4>Criptografia Simétrica</h4>
+                            <p>Usa a mesma chave para criptografar e descriptografar dados. É rápida e eficiente para grandes volumes de dados, mas requer distribuição segura da chave secreta entre as partes.</p>
+                            <ul>
+                                <li><strong>AES (Advanced Encryption Standard):</strong> Padrão atual usado mundialmente, disponível em 128, 192 ou 256 bits. Usado em VPNs, Wi-Fi (WPA2/3) e criptografia de disco.</li>
+                                <li><strong>DES e 3DES:</strong> Algoritmos mais antigos, DES já é considerado inseguro (56 bits), enquanto 3DES está sendo gradualmente substituído.</li>
+                                <li><strong>ChaCha20:</strong> Algoritmo moderno usado em TLS, VPNs e aplicativos móveis, mais eficiente que AES em dispositivos sem suporte hardware.</li>
+                                <li><strong>Blowfish e Twofish:</strong> Algoritmos flexíveis com chaves variáveis, usados em software de criptografia de arquivos.</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Velocidade e eficiência computacional. <strong>Desvantagens:</strong> Problema de distribuição e gerenciamento de chaves.</p>
+                            
+                            <h4>Criptografia Assimétrica</h4>
+                            <p>Usa um par de chaves matematicamente relacionadas: chave pública (compartilhada livremente) e chave privada (mantida em segredo). Dados criptografados com chave pública só podem ser descriptografados com a chave privada correspondente.</p>
+                            <ul>
+                                <li><strong>RSA (Rivest-Shamir-Adleman):</strong> Algoritmo mais usado para troca de chaves, assinaturas digitais e certificados. Segurança baseada na dificuldade de fatorar números primos grandes.</li>
+                                <li><strong>ECC (Elliptic Curve Cryptography):</strong> Oferece mesma segurança que RSA com chaves menores, ideal para dispositivos móveis e IoT.</li>
+                                <li><strong>Diffie-Hellman:</strong> Protocolo para troca segura de chaves em canais inseguros, base do protocolo TLS/SSL.</li>
+                                <li><strong>DSA (Digital Signature Algorithm):</strong> Específico para assinaturas digitais, garante autenticidade e não-repúdio.</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Soluciona problema de distribuição de chaves. <strong>Desvantagens:</strong> Mais lento computacionalmente.</p>
+                            
+                            <h4>Funções Hash Criptográficas</h4>
+                            <p>Transformam dados de qualquer tamanho em valor fixo (hash) de forma unidirecional - é impossível reverter o hash para obter dados originais. Usadas para verificar integridade de dados e armazenar senhas.</p>
+                            <p><strong>SHA-256 e SHA-3:</strong> Produzem hashes de 256 bits, usados em blockchain, certificados digitais e verificação de arquivos.</p>
+                            <p><strong>MD5:</strong> Produz hash de 128 bits, obsoleto para segurança mas ainda usado para checksums não-críticos.</p>
+                            <p><strong>bcrypt e Argon2:</strong> Funções especializadas para hash de senhas, incluem "salt" automático e são resistentes a ataques de força bruta.</p>
+                            
+                            <h4>Certificados Digitais e PKI</h4>
+                            <p>Certificados digitais são documentos eletrônicos que vinculam identidade de uma entidade à sua chave pública, emitidos por Autoridades Certificadoras (CAs) confiáveis.</p>
+                            <p><strong>PKI (Public Key Infrastructure):</strong> Sistema de hardware, software, políticas e procedimentos para criar, gerenciar e revogar certificados digitais.</p>
+                            <p><strong>Componentes:</strong> CA (Certificate Authority), RA (Registration Authority), certificados X.509, CRL (Certificate Revocation List) e OCSP (Online Certificate Status Protocol).</p>
+                            
+                            <h4>SSL/TLS (Secure Sockets Layer / Transport Layer Security)</h4>
+                            <p>Protocolos que estabelecem conexões criptografadas entre navegadores e servidores web. TLS é a versão moderna e segura do SSL.</p>
+                            <p><strong>Handshake TLS:</strong></p>
+                            <p>1. Cliente envia "Client Hello" com versões TLS suportadas e algoritmos de criptografia</p>
+                            <p>2. Servidor responde com "Server Hello", escolhe algoritmo e envia certificado digital</p>
+                            <p>3. Cliente valida certificado e gera chave de sessão usando chave pública do servidor</p>
+                            <p>4. Ambos derivam chaves simétricas para criptografar comunicação subsequente</p>
+                            <p><strong>HTTPS:</strong> HTTP sobre TLS, indicado pelo cadeado verde no navegador. Protege contra interceptação (man-in-the-middle) e garante autenticidade do site.</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Mensagens:</strong> WhatsApp, Signal e Telegram usam criptografia end-to-end para proteger conversas.</p>
+                            <p><strong>E-mail:</strong> PGP/GPG para criptografar e-mails, S/MIME em ambientes corporativos.</p>
+                            <p><strong>Armazenamento:</strong> BitLocker, FileVault e VeraCrypt criptografam discos inteiros.</p>
+                            <p><strong>Transações Financeiras:</strong> Bancos e cartões de crédito usam criptografia para proteger dados sensíveis.</p>
+                            <p><strong>Blockchain:</strong> Criptografia assimétrica garante propriedade e autenticidade de transações.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - LGPD -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="lgpdCard">
+                    <h3>LGPD e Privacidade Digital</h3>
+                    <p class="preview-text">Pesquisa sobre a Lei Geral de Proteção de Dados e suas implicações na proteção da privacidade online.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/lgpd.png" alt="LGPD e Privacidade" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é a LGPD?</h4>
+                            <p>A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) é a legislação brasileira que regula o tratamento de dados pessoais por organizações públicas e privadas. Inspirada no GDPR europeu, a LGPD entrou em vigor em setembro de 2020 e estabelece regras sobre coleta, armazenamento, tratamento e compartilhamento de dados pessoais, garantindo maior controle aos cidadãos sobre suas informações e impondo responsabilidades às empresas.</p>
+                            
+                            <h4>Conceitos Fundamentais da LGPD</h4>
+                            <ul>
+                                <li><strong>Dado Pessoal:</strong> Qualquer informação relacionada a pessoa identificada ou identificável (nome, CPF, e-mail, IP, localização, biometria).</li>
+                                <li><strong>Dado Sensível:</strong> Informações sobre origem racial/étnica, convicções religiosas, opiniões políticas, saúde, vida sexual, dados genéticos ou biométricos. Requer proteção especial.</li>
+                                <li><strong>Titular:</strong> Pessoa física a quem os dados pessoais se referem.</li>
+                                <li><strong>Controlador:</strong> Organização que decide sobre o tratamento de dados pessoais.</li>
+                                <li><strong>Operador:</strong> Entidade que realiza o tratamento de dados em nome do controlador.</li>
+                                <li><strong>Encarregado (DPO):</strong> Pessoa indicada pela organização para atuar como canal de comunicação com titulares e ANPD.</li>
+                                <li><strong>Tratamento:</strong> Qualquer operação com dados: coleta, armazenamento, modificação, consulta, transmissão, exclusão.</li>
+                            </ul>
+                            
+                            <h4>Princípios da LGPD</h4>
+                            <p><strong>Finalidade:</strong> Dados devem ser coletados para propósitos específicos, explícitos e legítimos.</p>
+                            <p><strong>Adequação:</strong> Tratamento deve ser compatível com as finalidades informadas ao titular.</p>
+                            <p><strong>Necessidade:</strong> Coletar apenas dados estritamente necessários para a finalidade pretendida (minimização).</p>
+                            <p><strong>Livre Acesso:</strong> Titulares têm direito de consultar gratuitamente seus dados de forma facilitada.</p>
+                            <p><strong>Transparência:</strong> Informações claras e acessíveis sobre tratamento de dados.</p>
+                            <p><strong>Segurança:</strong> Medidas técnicas e administrativas para proteger dados contra acessos não autorizados.</p>
+                            <p><strong>Prevenção:</strong> Adotar medidas preventivas para evitar danos aos titulares.</p>
+                            <p><strong>Não Discriminação:</strong> Impossibilidade de tratamento para fins discriminatórios.</p>
+                            <p><strong>Responsabilização:</strong> Demonstrar adoção de medidas eficazes de conformidade.</p>
+                            
+                            <h4>Direitos dos Titulares</h4>
+                            <ul>
+                                <li>Confirmação de existência de tratamento de seus dados</li>
+                                <li>Acesso aos dados pessoais armazenados</li>
+                                <li>Correção de dados incompletos, inexatos ou desatualizados</li>
+                                <li>Anonimização, bloqueio ou eliminação de dados desnecessários</li>
+                                <li>Portabilidade dos dados para outro fornecedor de serviço</li>
+                                <li>Eliminação de dados tratados com consentimento</li>
+                                <li>Informação sobre compartilhamento de dados com terceiros</li>
+                                <li>Revogação do consentimento a qualquer momento</li>
+                                <li>Oposição ao tratamento realizado sem consentimento</li>
+                            </ul>
+                            
+                            <h4>Bases Legais para Tratamento</h4>
+                            <p>A LGPD permite tratamento de dados apenas com base legal válida:</p>
+                            <p><strong>Consentimento:</strong> Manifestação livre, informada e inequívoca do titular autorizando o tratamento.</p>
+                            <p><strong>Legítimo Interesse:</strong> Situações legítimas considerando direitos dos titulares (ex: prevenção à fraude).</p>
+                            <p><strong>Execução de Contrato:</strong> Necessário para cumprir obrigações contratuais.</p>
+                            <p><strong>Exercício Regular de Direitos:</strong> Em processos judiciais, administrativos ou arbitrais.</p>
+                            <p><strong>Proteção da Vida:</strong> Necessário para proteção da vida ou incolumidade física.</p>
+                            <p><strong>Tutela da Saúde:</strong> Por profissionais de saúde ou autoridades sanitárias.</p>
+                            <p><strong>Obrigação Legal:</strong> Cumprimento de obrigação legal ou regulatória.</p>
+                            <p><strong>Políticas Públicas:</strong> Execução de políticas públicas por órgãos governamentais.</p>
+                            
+                            <h4>ANPD (Autoridade Nacional de Proteção de Dados)</h4>
+                            <p>Órgão federal responsável por fiscalizar e aplicar sanções por descumprimento da LGPD. Competências incluem elaborar diretrizes, promover educação sobre proteção de dados, receber reclamações e realizar auditorias.</p>
+                            
+                            <h4>Sanções e Penalidades</h4>
+                            <p>Organizações que violam a LGPD podem sofrer:</p>
+                            <ul>
+                                <li>Advertência com prazo para medidas corretivas</li>
+                                <li>Multa simples de até 2% do faturamento (limitada a R$ 50 milhões por infração)</li>
+                                <li>Multa diária</li>
+                                <li>Publicização da infração</li>
+                                <li>Bloqueio ou eliminação dos dados pessoais</li>
+                                <li>Suspensão parcial ou proibição total de atividades relacionadas a dados</li>
+                            </ul>
+                            
+                            <h4>Privacidade Digital e Boas Práticas</h4>
+                            <p><strong>Privacy by Design:</strong> Incorporar privacidade desde a concepção de sistemas e processos.</p>
+                            <p><strong>Privacy by Default:</strong> Configurações padrão devem oferecer máximo de privacidade.</p>
+                            <p><strong>Relatório de Impacto (RIPD):</strong> Documentação de avaliação de riscos para tratamentos de alto impacto.</p>
+                            <p><strong>Pseudonimização e Anonimização:</strong> Técnicas para reduzir identificação direta de indivíduos.</p>
+                            <p><strong>Gestão de Incidentes:</strong> Planos para responder rapidamente a vazamentos de dados.</p>
+                            <p><strong>Treinamento:</strong> Capacitação contínua de funcionários sobre proteção de dados.</p>
+                            <p><strong>Cookies e Rastreamento:</strong> Obter consentimento explícito para cookies não essenciais.</p>
+                            <p><strong>Política de Privacidade:</strong> Documento claro explicando como dados são tratados.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOCKCHAIN -->
+        <section>
+            <h2>Blockchain</h2>
+            <p>Exploração da tecnologia blockchain, criptomoedas e aplicações descentralizadas.</p>
+            
+            <!-- Card Expansível - Blockchain -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="blockchainCard">
+                    <h3>Introdução ao Blockchain</h3>
+                    <p class="preview-text">Compreensão dos conceitos fundamentais: blocos, hashing, consensus e distribuição de ledger.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/blockchain.png" alt="Blockchain" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Blockchain?</h4>
+                            <p>Blockchain é uma tecnologia de registro distribuído (DLT - Distributed Ledger Technology) que funciona como um livro-razão digital descentralizado e imutável. Cada transação é agrupada em blocos que são encadeados criptograficamente, formando uma cadeia contínua e verificável. Diferente de sistemas tradicionais centralizados, o blockchain distribui cópias idênticas dos dados entre múltiplos participantes (nós) da rede, eliminando a necessidade de uma autoridade central.</p>
+                            
+                            <h4>Componentes Fundamentais</h4>
+                            <ul>
+                                <li><strong>Blocos:</strong> Estruturas de dados que contêm um conjunto de transações, timestamp, hash do bloco anterior e um nonce usado na mineração.</li>
+                                <li><strong>Hash Criptográfico:</strong> Função matemática (SHA-256) que gera uma impressão digital única para cada bloco, garantindo integridade dos dados.</li>
+                                <li><strong>Cadeia de Blocos:</strong> Cada bloco contém o hash do bloco anterior, criando uma sequência imutável onde alterar um bloco invalidaria toda a cadeia subsequente.</li>
+                                <li><strong>Rede Peer-to-Peer (P2P):</strong> Arquitetura descentralizada onde cada nó mantém uma cópia completa do blockchain e valida transações independentemente.</li>
+                                <li><strong>Criptografia Assimétrica:</strong> Sistema de chaves públicas e privadas que garante autenticação e segurança das transações.</li>
+                            </ul>
+                            
+                            <h4>Mecanismos de Consenso</h4>
+                            <p><strong>Proof of Work (PoW):</strong> Mineradores competem para resolver problemas matemáticos complexos. O primeiro a resolver adiciona o bloco e recebe recompensas. Usado pelo Bitcoin, consome muita energia mas é extremamente seguro.</p>
+                            <p><strong>Proof of Stake (PoS):</strong> Validadores são escolhidos com base na quantidade de criptomoedas que possuem e estão dispostos a "apostar". Mais eficiente energeticamente, usado pelo Ethereum 2.0.</p>
+                            <p><strong>Delegated Proof of Stake (DPoS):</strong> Detentores de tokens votam em delegados que validam transações, oferecendo maior escalabilidade.</p>
+                            <p><strong>Practical Byzantine Fault Tolerance (PBFT):</strong> Usado em blockchains privadas, permite consenso mesmo com nós maliciosos, ideal para ambientes corporativos.</p>
+                            
+                            <h4>Tipos de Blockchain</h4>
+                            <p><strong>Blockchain Público:</strong> Aberto a qualquer participante (Bitcoin, Ethereum). Totalmente descentralizado e transparente, mas com velocidade limitada.</p>
+                            <p><strong>Blockchain Privado:</strong> Acesso restrito a participantes autorizados (Hyperledger). Maior controle e velocidade, usado em empresas.</p>
+                            <p><strong>Blockchain Consórcio:</strong> Híbrido controlado por grupo específico de organizações, equilibrando descentralização e controle.</p>
+                            
+                            <h4>Aplicações Além das Criptomoedas</h4>
+                            <p><strong>Supply Chain:</strong> Rastreamento de produtos desde fabricação até consumidor final, garantindo autenticidade e transparência.</p>
+                            <p><strong>Identidade Digital:</strong> Sistemas de autenticação descentralizados onde usuários controlam seus próprios dados.</p>
+                            <p><strong>Saúde:</strong> Registros médicos seguros e compartilháveis entre instituições mantendo privacidade do paciente.</p>
+                            <p><strong>Votação Eletrônica:</strong> Sistemas de votação transparentes e imutáveis que eliminam fraudes.</p>
+                            <p><strong>Propriedade Intelectual:</strong> Registro de direitos autorais e patentes com prova de propriedade inalterável.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Bitcoin -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="bitcoinCard">
+                    <h3>Criptomoedas e Bitcoin</h3>
+                    <p class="preview-text">Análise do funcionamento do Bitcoin, mineração, wallets e o impacto das criptomoedas na economia.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/bitcoin.jpg" alt="Bitcoin e Criptomoedas" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Bitcoin?</h4>
+                            <p>Bitcoin (BTC) é a primeira criptomoeda descentralizada criada em 2009 por Satoshi Nakamoto (pseudônimo). É uma moeda digital peer-to-peer que funciona sem autoridade central ou bancos, utilizando blockchain para registrar todas as transações de forma transparente e imutável. O Bitcoin revolucionou o conceito de dinheiro ao criar um sistema monetário completamente digital e descentralizado.</p>
+                            
+                            <h4>Como Funciona o Bitcoin</h4>
+                            <ul>
+                                <li><strong>Transações:</strong> Usuários enviam bitcoins de uma carteira para outra usando endereços criptográficos. Cada transação é assinada digitalmente com chave privada.</li>
+                                <li><strong>Verificação:</strong> Transações são agrupadas em mempool e aguardam validação pelos mineradores através do processo de mineração.</li>
+                                <li><strong>Blocos:</strong> Aproximadamente a cada 10 minutos, um novo bloco contendo transações validadas é adicionado à blockchain.</li>
+                                <li><strong>Confirmações:</strong> Quanto mais blocos são adicionados após uma transação, mais segura ela se torna. Geralmente 6 confirmações são consideradas seguras.</li>
+                                <li><strong>Limite de Fornecimento:</strong> Apenas 21 milhões de bitcoins existirão, criando escassez digital. Atualmente cerca de 19 milhões já foram minerados.</li>
+                            </ul>
+                            
+                            <h4>Mineração de Bitcoin</h4>
+                            <p>Mineração é o processo computacional que valida transações e adiciona novos blocos ao blockchain. Mineradores usam hardware especializado (ASICs) para resolver problemas matemáticos complexos baseados em SHA-256. O primeiro a encontrar a solução válida recebe recompensas em bitcoin (atualmente 6.25 BTC por bloco) mais taxas de transação.</p>
+                            <p>O processo de mineração também regula a emissão de novos bitcoins. A cada 210.000 blocos (aproximadamente 4 anos), ocorre o "halving", onde a recompensa é reduzida pela metade, controlando a inflação.</p>
+                            
+                            <h4>Carteiras (Wallets)</h4>
+                            <p><strong>Hot Wallets:</strong> Carteiras conectadas à internet (apps, exchanges). Mais convenientes mas menos seguras para grandes quantias.</p>
+                            <p><strong>Cold Wallets:</strong> Carteiras offline (hardware wallets, paper wallets). Máxima segurança para armazenamento de longo prazo.</p>
+                            <p><strong>Custodial vs Non-Custodial:</strong> Carteiras custodiais são gerenciadas por terceiros (exchanges), enquanto non-custodial dão controle total das chaves privadas ao usuário.</p>
+                            
+                            <h4>Outras Criptomoedas Importantes</h4>
+                            <p><strong>Ethereum (ETH):</strong> Plataforma para contratos inteligentes e aplicações descentralizadas.</p>
+                            <p><strong>Binance Coin (BNB):</strong> Token nativo da exchange Binance com múltiplas utilidades.</p>
+                            <p><strong>Cardano (ADA):</strong> Blockchain focado em sustentabilidade e pesquisa acadêmica.</p>
+                            <p><strong>Solana (SOL):</strong> Blockchain de alta velocidade com baixas taxas de transação.</p>
+                            <p><strong>Stablecoins (USDT, USDC):</strong> Criptomoedas atreladas ao dólar para estabilidade de preço.</p>
+                            
+                            <h4>Impacto Econômico e Social</h4>
+                            <p><strong>Inclusão Financeira:</strong> Acesso a serviços financeiros para pessoas sem conta bancária (unbanked).</p>
+                            <p><strong>Remessas Internacionais:</strong> Transferências rápidas e baratas sem intermediários bancários.</p>
+                            <p><strong>Proteção contra Inflação:</strong> Em países com moedas instáveis, Bitcoin serve como reserva de valor.</p>
+                            <p><strong>DeFi (Finanças Descentralizadas):</strong> Empréstimos, investimentos e serviços financeiros sem bancos tradicionais.</p>
+                            <p><strong>Desafios:</strong> Volatilidade de preço, regulamentação incerta, consumo energético e uso em atividades ilícitas.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Ethereum -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="ethereumCard">
+                    <h3>Smart Contracts e Ethereum</h3>
+                    <p class="preview-text">Estudo sobre contratos inteligentes, plataforma Ethereum e aplicações descentralizadas (DApps).</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/ethereum.jpg" alt="Ethereum e Smart Contracts" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Ethereum?</h4>
+                            <p>Ethereum é uma plataforma blockchain descentralizada criada por Vitalik Buterin em 2015 que vai além das transações financeiras simples. Enquanto Bitcoin é principalmente uma moeda digital, Ethereum é um "computador mundial" que permite executar programas descentralizados (smart contracts) de forma autônoma e imutável. A criptomoeda nativa da rede é o Ether (ETH), usado para pagar taxas de transação (gas) e recompensar validadores.</p>
+                            
+                            <h4>Smart Contracts (Contratos Inteligentes)</h4>
+                            <p>Smart contracts são programas autoexecutáveis armazenados no blockchain que executam automaticamente quando condições predefinidas são atendidas. Escritos geralmente em Solidity, eles eliminam intermediários, reduzem custos e garantem execução imparcial de acordos.</p>
+                            <p><strong>Características:</strong></p>
+                            <ul>
+                                <li><strong>Imutabilidade:</strong> Uma vez implantados no blockchain, não podem ser alterados, garantindo confiança no código.</li>
+                                <li><strong>Transparência:</strong> Código é público e verificável por qualquer pessoa na rede.</li>
+                                <li><strong>Determinístico:</strong> Sempre produz o mesmo resultado dadas as mesmas entradas.</li>
+                                <li><strong>Distribuído:</strong> Executado simultaneamente em todos os nós da rede Ethereum.</li>
+                                <li><strong>Sem Downtime:</strong> Funcionam 24/7 sem possibilidade de censura ou interrupção.</li>
+                            </ul>
+                            
+                            <h4>Ethereum Virtual Machine (EVM)</h4>
+                            <p>A EVM é o ambiente de execução descentralizado que processa smart contracts. Funciona como uma máquina de estados que transita de um estado para outro através de transações. Cada operação consome "gas" (taxa computacional paga em ETH) para prevenir spam e loops infinitos. A EVM é Turing-completa, permitindo criar qualquer lógica computacional imaginável.</p>
+                            
+                            <h4>DApps (Aplicações Descentralizadas)</h4>
+                            <p>DApps são aplicações que executam em redes blockchain sem controle centralizado. A lógica de negócios fica em smart contracts enquanto a interface do usuário é tradicional (web/mobile).</p>
+                            <p><strong>Exemplos de DApps:</strong></p>
+                            <p><strong>Uniswap:</strong> Exchange descentralizada (DEX) para trocar tokens sem intermediários.</p>
+                            <p><strong>Aave:</strong> Protocolo de empréstimo DeFi onde usuários podem emprestar/tomar emprestado criptomoedas.</p>
+                            <p><strong>OpenSea:</strong> Marketplace de NFTs (tokens não fungíveis) para arte digital e colecionáveis.</p>
+                            <p><strong>Compound:</strong> Plataforma de empréstimos algorítmicos com juros determinados por oferta/demanda.</p>
+                            <p><strong>Axie Infinity:</strong> Jogo play-to-earn baseado em NFTs onde jogadores ganham criptomoedas.</p>
+                            
+                            <h4>Tokens e Padrões</h4>
+                            <p><strong>ERC-20:</strong> Padrão para tokens fungíveis (moedas). Define interface comum para criar criptomoedas na Ethereum.</p>
+                            <p><strong>ERC-721:</strong> Padrão para NFTs (tokens não fungíveis), cada token é único e indivisível.</p>
+                            <p><strong>ERC-1155:</strong> Padrão multi-token que combina fungíveis e não fungíveis em um único contrato.</p>
+                            
+                            <h4>Ethereum 2.0 e Atualizações</h4>
+                            <p><strong>The Merge (2022):</strong> Transição de Proof of Work para Proof of Stake, reduzindo consumo energético em 99.95%.</p>
+                            <p><strong>Sharding:</strong> Divisão da rede em "shards" paralelos para aumentar escalabilidade e reduzir taxas.</p>
+                            <p><strong>Layer 2 Solutions:</strong> Polygon, Arbitrum e Optimism processam transações fora da mainnet, oferecendo velocidade e taxas baixas.</p>
+                            <p><strong>EIP-1559:</strong> Modelo de taxas que queima parte do ETH em cada transação, tornando-o deflacionário.</p>
+                            
+                            <h4>Casos de Uso</h4>
+                            <p><strong>DeFi:</strong> Sistema financeiro descentralizado sem bancos tradicionais.</p>
+                            <p><strong>DAOs:</strong> Organizações autônomas descentralizadas governadas por código e votação comunitária.</p>
+                            <p><strong>Identidade Digital:</strong> Sistemas de identidade soberana onde usuários controlam seus dados.</p>
+                            <p><strong>Tokenização de Ativos:</strong> Representação digital de propriedades, arte, ações e commodities.</p>
+                            <p><strong>Jogos e Metaverso:</strong> Economias virtuais com propriedade real de itens digitais.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- AUTOMAÇÃO E ROBÓTICA -->
+        <section>
+            <h2>Automação e Robótica</h2>
+            <p>Projetos envolvendo automação de processos, robótica e sistemas inteligentes.</p>
+            
+            <!-- Card Expansível - Arduino -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="arduinoCard">
+                    <h3>Arduino e Eletrônica Básica</h3>
+                    <p class="preview-text">Desenvolvimento de projetos com Arduino: sensores, LEDs, motores e automação residencial.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/arduino.jpeg" alt="Arduino e Eletrônica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Arduino?</h4>
+                            <p>Arduino é uma plataforma de prototipagem eletrônica open-source que consiste em uma placa de microcontrolador e um ambiente de desenvolvimento integrado (IDE). Criado para tornar a eletrônica e programação acessíveis a todos, o Arduino permite criar projetos interativos que podem ler entradas (sensores, botões) e controlar saídas (LEDs, motores, displays).</p>
+                            
+                            <h4>Componentes Essenciais</h4>
+                            <ul>
+                                <li><strong>Microcontrolador:</strong> Cérebro do Arduino, geralmente ATmega328P, que executa o código programado.</li>
+                                <li><strong>Pinos Digitais e Analógicos:</strong> Interfaces para conectar sensores, LEDs, motores e outros componentes eletrônicos.</li>
+                                <li><strong>Alimentação:</strong> Pode ser alimentado via USB ou fonte externa (7-12V).</li>
+                                <li><strong>Porta USB:</strong> Para programação e comunicação serial com o computador.</li>
+                                <li><strong>Regulador de Tensão:</strong> Converte a tensão de entrada para 5V necessários para os componentes.</li>
+                            </ul>
+                            
+                            <h4>Conceitos de Eletrônica Básica</h4>
+                            <p><strong>Circuitos Elétricos:</strong> Entendimento de corrente, tensão e resistência através da Lei de Ohm (V = I × R).</p>
+                            <p><strong>Componentes Passivos:</strong> Resistores limitam corrente, capacitores armazenam energia e LEDs emitem luz quando polarizados corretamente.</p>
+                            <p><strong>Sensores:</strong> Dispositivos que convertem grandezas físicas (temperatura, luz, movimento) em sinais elétricos.</p>
+                            <p><strong>Atuadores:</strong> Componentes que realizam ações físicas como motores DC, servomotores e relés.</p>
+                            
+                            <h4>Projetos Práticos</h4>
+                            <p><strong>Sistema de Iluminação Inteligente:</strong> LEDs controlados por sensores de luminosidade (LDR) que acendem automaticamente no escuro.</p>
+                            <p><strong>Estação Meteorológica:</strong> Medição de temperatura, umidade e pressão atmosférica com sensores DHT22 e BMP280.</p>
+                            <p><strong>Automação Residencial:</strong> Controle de lâmpadas, ventiladores e aparelhos via Bluetooth ou Wi-Fi usando módulos HC-05 ou ESP8266.</p>
+                            <p><strong>Sistema de Segurança:</strong> Alarme com sensor de movimento PIR e buzzer que envia notificações.</p>
+                            <p><strong>Irrigação Automática:</strong> Sistema que aciona bomba d'água baseado em leitura de sensor de umidade do solo.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Robótica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="roboticaCard">
+                    <h3>Robótica Educacional</h3>
+                    <p class="preview-text">Construção e programação de robôs utilizando kits LEGO Mindstorms e plataformas educacionais.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/robotica.jpg" alt="Robótica Educacional" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Robótica Educacional?</h4>
+                            <p>Robótica Educacional é uma metodologia de ensino que utiliza robôs e kits de montagem para desenvolver habilidades em ciência, tecnologia, engenharia e matemática (STEM). Através de atividades práticas e desafios, os estudantes aprendem conceitos de programação, mecânica, eletrônica e resolução de problemas de forma lúdica e interativa.</p>
+                            
+                            <h4>Plataformas Educacionais</h4>
+                            <ul>
+                                <li><strong>LEGO Mindstorms:</strong> Kit versátil com blocos LEGO, motores, sensores e controlador programável EV3 que permite criar robôs complexos.</li>
+                                <li><strong>Arduino Robótico:</strong> Plataforma open-source para construir robôs personalizados com sensores ultrassônicos, motores e shields específicos.</li>
+                                <li><strong>Raspberry Pi:</strong> Computador compacto que adiciona visão computacional e processamento avançado aos projetos robóticos.</li>
+                                <li><strong>VEX Robotics:</strong> Sistema modular usado em competições escolares com componentes de metal e programação em C++.</li>
+                                <li><strong>mBot:</strong> Robô educacional baseado em Arduino, ideal para iniciantes aprenderem programação por blocos.</li>
+                            </ul>
+                            
+                            <h4>Conceitos Fundamentais</h4>
+                            <p><strong>Mecânica:</strong> Engrenagens, alavancas, rodas e sistemas de transmissão que convertem energia em movimento.</p>
+                            <p><strong>Sensores:</strong> Ultrassônicos para distância, infravermelhos para linha, giroscópios para equilíbrio e câmeras para visão.</p>
+                            <p><strong>Programação:</strong> Linguagens visuais (Scratch, Blockly) e textuais (Python, C++) para controlar comportamentos do robô.</p>
+                            <p><strong>Algoritmos:</strong> Sequências lógicas, estruturas condicionais e loops para tomada de decisões autônomas.</p>
+                            
+                            <h4>Competições e Desafios</h4>
+                            <p><strong>First LEGO League (FLL):</strong> Competição internacional onde equipes resolvem desafios do mundo real usando robôs LEGO.</p>
+                            <p><strong>Olimpíada Brasileira de Robótica (OBR):</strong> Competição nacional com modalidades práticas e teóricas para estudantes brasileiros.</p>
+                            <p><strong>RoboCup:</strong> Campeonato mundial focado em futebol de robôs e robôs de resgate.</p>
+                            <p><strong>Seguidor de Linha:</strong> Desafio clássico onde o robô deve percorrer um trajeto marcado autonomamente usando sensores.</p>
+                            <p><strong>Sumô de Robôs:</strong> Robôs competem para empurrar o adversário para fora de um ringue circular.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - IA e ML -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="iaCard">
+                    <h3>Inteligência Artificial e Machine Learning</h3>
+                    <p class="preview-text">Introdução aos conceitos de IA, aprendizado de máquina e redes neurais aplicadas à robótica.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/IA.jpg" alt="Inteligência Artificial" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Inteligência Artificial?</h4>
+                            <p>Inteligência Artificial (IA) é o campo da ciência da computação dedicado a criar sistemas capazes de realizar tarefas que normalmente requerem inteligência humana, como reconhecimento de padrões, tomada de decisões, compreensão de linguagem natural e aprendizado a partir de experiências. Machine Learning (Aprendizado de Máquina) é um subcampo da IA que permite que computadores aprendam e melhorem com a experiência sem serem explicitamente programados.</p>
+                            
+                            <h4>Tipos de Aprendizado de Máquina</h4>
+                            <ul>
+                                <li><strong>Aprendizado Supervisionado:</strong> O modelo aprende com dados rotulados, como classificação de imagens ou previsão de preços.</li>
+                                <li><strong>Aprendizado Não Supervisionado:</strong> Descobre padrões ocultos em dados não rotulados através de clustering e redução de dimensionalidade.</li>
+                                <li><strong>Aprendizado por Reforço:</strong> O agente aprende através de tentativa e erro, recebendo recompensas ou penalidades por suas ações.</li>
+                                <li><strong>Deep Learning:</strong> Redes neurais profundas com múltiplas camadas que aprendem representações complexas de dados.</li>
+                            </ul>
+                            
+                            <h4>Redes Neurais Artificiais</h4>
+                            <p>Inspiradas no cérebro humano, as redes neurais consistem em neurônios artificiais organizados em camadas. Cada neurônio recebe entradas, aplica pesos e funções de ativação, e passa o resultado para a próxima camada. Durante o treinamento, os pesos são ajustados através do algoritmo de backpropagation para minimizar erros e melhorar predições.</p>
+                            
+                            <h4>IA na Robótica</h4>
+                            <p><strong>Visão Computacional:</strong> Redes neurais convolucionais (CNN) permitem que robôs identifiquem objetos, rostos e obstáculos através de câmeras.</p>
+                            <p><strong>Navegação Autônoma:</strong> Algoritmos de pathfinding e SLAM (Simultaneous Localization and Mapping) permitem que robôs se movam e mapeiem ambientes desconhecidos.</p>
+                            <p><strong>Manipulação de Objetos:</strong> IA permite que braços robóticos aprendam a pegar objetos de formas e tamanhos variados.</p>
+                            <p><strong>Interação Natural:</strong> Processamento de linguagem natural (NLP) e síntese de voz permitem comunicação humano-robô.</p>
+                            
+                            <h4>Ferramentas e Frameworks</h4>
+                            <p><strong>TensorFlow e PyTorch:</strong> Bibliotecas Python para construir e treinar modelos de deep learning.</p>
+                            <p><strong>OpenCV:</strong> Biblioteca de visão computacional para processamento de imagens e vídeos em tempo real.</p>
+                            <p><strong>Scikit-learn:</strong> Ferramentas para machine learning tradicional com algoritmos prontos para classificação e regressão.</p>
+                            <p><strong>ROS (Robot Operating System):</strong> Framework que integra IA com controle robótico, sensores e atuadores.</p>
+                            <p><strong>Keras:</strong> API de alto nível que simplifica a criação de redes neurais complexas.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDGE COMPUTING -->
+        <section>
+            <h2>Edge Computing</h2>
+            <p>Estudos sobre computação distribuída, IoT e processamento de dados na borda da rede.</p>
+            
+            <!-- Card Expansível -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="edgeComputingCard">
+                    <h3>Conceitos de Edge Computing</h3>
+                    <p class="preview-text">Análise da arquitetura de computação na borda e suas vantagens sobre cloud computing tradicional.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/edge-computing.png" alt="Edge Computing" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Edge Computing?</h4>
+                            <p>Edge Computing é um paradigma de computação distribuída que aproxima o processamento de dados da fonte geradora, ou seja, da "borda" da rede. Ao contrário do modelo tradicional de cloud computing, onde os dados são enviados para servidores centralizados distantes, o edge computing processa informações localmente em dispositivos próximos ao usuário final.</p>
+                            
+                            <h4>Principais Vantagens</h4>
+                            <ul>
+                                <li><strong>Menor Latência:</strong> Processamento local reduz drasticamente o tempo de resposta, essencial para aplicações em tempo real.</li>
+                                <li><strong>Redução de Largura de Banda:</strong> Apenas dados relevantes são enviados para a nuvem, economizando recursos de rede.</li>
+                                <li><strong>Maior Confiabilidade:</strong> Funcionamento independente mesmo com conexão limitada à internet.</li>
+                                <li><strong>Privacidade e Segurança:</strong> Dados sensíveis podem ser processados localmente sem necessidade de transmissão externa.</li>
+                            </ul>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p>Edge computing é fundamental em veículos autônomos, realidade aumentada/virtual, cidades inteligentes, indústria 4.0, dispositivos médicos conectados e sistemas de vigilância inteligente. A tecnologia permite decisões instantâneas que seriam impossíveis com a latência da cloud tradicional.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - IoT -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="iotCard">
+                    <h3>Internet das Coisas (IoT)</h3>
+                    <p class="preview-text">Estudo sobre dispositivos IoT, sensores inteligentes e conectividade M2M (Machine-to-Machine).</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/iot.jpeg" alt="Internet das Coisas" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Internet das Coisas?</h4>
+                            <p>Internet das Coisas (IoT - Internet of Things) é uma rede de dispositivos físicos incorporados com sensores, software e outras tecnologias que conectam e trocam dados com outros dispositivos e sistemas pela internet. Esses objetos "inteligentes" coletam, enviam e agem sobre dados adquiridos do ambiente ao seu redor.</p>
+                            
+                            <h4>Componentes Principais</h4>
+                            <ul>
+                                <li><strong>Sensores e Atuadores:</strong> Coletam dados do ambiente (temperatura, movimento, luz) e executam ações físicas.</li>
+                                <li><strong>Conectividade:</strong> Protocolos como Wi-Fi, Bluetooth, Zigbee, LoRa e 5G para comunicação entre dispositivos.</li>
+                                <li><strong>Processamento de Dados:</strong> Edge computing ou cloud computing para análise e tomada de decisões.</li>
+                                <li><strong>Interface do Usuário:</strong> Aplicativos móveis, dashboards web e assistentes virtuais para interação.</li>
+                            </ul>
+                            
+                            <h4>Aplicações no Mundo Real</h4>
+                            <p><strong>Smart Homes:</strong> Termostatos inteligentes, lâmpadas conectadas, fechaduras e sistemas de segurança controlados remotamente.</p>
+                            <p><strong>Cidades Inteligentes:</strong> Semáforos adaptativos, gestão de resíduos, iluminação pública eficiente e monitoramento ambiental.</p>
+                            <p><strong>Agricultura de Precisão:</strong> Sensores de solo, drones para monitoramento de plantações e sistemas automatizados de irrigação.</p>
+                            <p><strong>Saúde Conectada:</strong> Wearables que monitoram sinais vitais, dispositivos médicos implantáveis e telemedicina.</p>
+                            <p><strong>Indústria 4.0:</strong> Manutenção preditiva, rastreamento de ativos e otimização de linhas de produção.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Aplicações em Tempo Real -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="tempoRealCard">
+                    <h3>Aplicações em Tempo Real</h3>
+                    <p class="preview-text">Desenvolvimento de sistemas que exigem baixa latência: veículos autônomos, realidade aumentada e telemedicina.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/tempo-real.png" alt="Aplicações em Tempo Real" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Sistemas em Tempo Real</h4>
+                            <p>Aplicações em tempo real são sistemas computacionais que precisam processar e responder a eventos dentro de restrições temporais específicas. A latência mínima é crítica, pois atrasos podem comprometer a funcionalidade, segurança ou experiência do usuário.</p>
+                            
+                            <h4>Node.js e Aplicações em Tempo Real</h4>
+                            <p>Node.js é uma plataforma de desenvolvimento baseada no motor V8 do JavaScript que se tornou essencial para aplicações em tempo real devido à sua arquitetura orientada a eventos e modelo de I/O não bloqueante. Suas principais vantagens incluem:</p>
+                            <ul>
+                                <li><strong>Event Loop:</strong> Processamento assíncrono que permite lidar com milhares de conexões simultâneas sem bloquear threads.</li>
+                                <li><strong>WebSockets:</strong> Comunicação bidirecional full-duplex entre cliente e servidor em tempo real.</li>
+                                <li><strong>Socket.io:</strong> Biblioteca que simplifica a implementação de comunicação em tempo real com fallbacks automáticos.</li>
+                                <li><strong>Performance:</strong> Alta velocidade de execução ideal para aplicações que exigem respostas instantâneas.</li>
+                                <li><strong>Ecosystem:</strong> NPM oferece milhares de pacotes prontos para diferentes necessidades de tempo real.</li>
+                            </ul>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Chat e Mensageria:</strong> Aplicações de mensagens instantâneas como Slack, WhatsApp Web e Discord utilizam Node.js para entrega de mensagens em tempo real.</p>
+                            <p><strong>Colaboração Online:</strong> Ferramentas como Google Docs, Figma e Trello usam sincronização em tempo real para edição colaborativa.</p>
+                            <p><strong>Gaming Multiplayer:</strong> Jogos online que necessitam sincronizar ações de múltiplos jogadores instantaneamente.</p>
+                            <p><strong>Dashboards de Monitoramento:</strong> Painéis que exibem métricas ao vivo de sistemas, servidores ou dados financeiros.</p>
+                            <p><strong>Streaming de Dados:</strong> Transmissão ao vivo de áudio, vídeo e dados de sensores IoT.</p>
+                            <p><strong>Telemedicina:</strong> Consultas médicas online com vídeo em tempo real e monitoramento remoto de pacientes.</p>
+                            <p><strong>Veículos Autônomos:</strong> Processamento instantâneo de dados de sensores para tomada de decisões críticas de navegação e segurança.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Portfólio - Desenvolvido por Arthur Molina</p>
+    </footer>
+
+    <script src="../Script/script.js"></script>
+</body>
+</html>

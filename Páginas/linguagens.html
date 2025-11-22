@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguagens - Meu Portfólio</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Linguagens</h1>
+        <nav>
+            <a href="../index.php">Início</a>
+            <a href="ti.html">T.I.</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="natureza.html">Natureza</a>
+            <a href="matematica.html">Matemática</a> 
+        </nav>
+    </header>
+
+    <main>
+        <!-- LÍNGUA PORTUGUESA -->
+        <section>
+            <h2>Língua Portuguesa</h2>
+            <p>Estudos sobre gramática, literatura, produção textual e análise linguística.</p>
+            
+            <!-- Card Expansível - Literatura -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="literaturaCard">
+                    <h3>Literatura - Trovadorismo e Humanismo</h3>
+                    <p class="preview-text">Estudo das cantigas medievais e primeiras manifestações literárias em língua portuguesa.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/trovadorismo.jpeg" alt="Trovadorismo" class="card-image">
+                        <div class="expanded-text">
+                            <h4>As Origens da Literatura Portuguesa</h4>
+                            <p>O Trovadorismo marca o início da literatura em língua portuguesa, desenvolvendo-se entre os séculos XII e XIV durante a Idade Média. Este período literário reflete a sociedade feudal e os valores cavalheirescos, sendo produzido principalmente por nobres e clérigos em ambiente cortesão.</p>
+                            
+                            <h4>Características do Trovadorismo</h4>
+                            <ul>
+                                <li><strong>Período:</strong> 1189 a 1434 (Cantiga da Ribeirinha até nomeação de Fernão Lopes)</li>
+                                <li><strong>Contexto Histórico:</strong> Sociedade feudal, Cruzadas, formação de Portugal</li>
+                                <li><strong>Temas:</strong> Amor, saudade, crítica social, religião</li>
+                                <li><strong>Forma:</strong> Poesia cantada, versificação rigorosa, refrão</li>
+                                <li><strong>Fontes:</strong> Cancioneiros (da Ajuda, da Vaticana, Colocci-Brancuti)</li>
+                            </ul>
+                            
+                            <h4>Cantigas Trovadorescas</h4>
+                            <p><strong>Cantigas de Amor:</strong>
+                                <ul>
+                                    <li>Voz masculina, amor idealizado e platônico</li>
+                                    <li>Senhor (senhora) como objeto de devoção</li>
+                                    <li>Coita (sofrimento amoroso) como tema central</li>
+                                    <li>Exemplo: "Ai flores, ai flores do verde pino"</li>
+                                </ul>
+                            </p>
+                            <p><strong>Cantigas de Amigo:</strong>
+                                <ul>
+                                    <li>Voz feminina, amor mais concreto e sensual</li>
+                                    <li>Ambiente popular, diálogo com a natureza</li>
+                                    <li>Paralelismo e refrão marcantes</li>
+                                    <li>Exemplo: "Ondas do mar de Vigo" de Martin Codax</li>
+                                </ul>
+                            </p>
+                            <p><strong>Cantigas de Escárnio e Maldizer:</strong>
+                                <ul>
+                                    <li>Crítica social e sátira pessoal</li>
+                                    <li>Escárnio: ironia indireta</li>
+                                    <li>Maldizer: crítica direta e pessoal</li>
+                                    <li>Exemplo: Cantigas de Afonso X, o Sábio</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Transição para o Humanismo</h4>
+                            <p>O Humanismo (1434-1527) marca a transição da Idade Média para o Renascimento, caracterizado por:</p>
+                            <p><strong>Novos Valores:</strong> Antropocentrismo, racionalismo, valorização do ser humano</p>
+                            <p><strong>Teatro de Gil Vicente:</strong> Auto da Barca do Inferno, Auto da Índia</p>
+                            <p><strong>Prosa Crônica:</strong> Fernão Lopes e suas crônicas históricas</p>
+                            <p><strong>Poesia Palaciana:</strong> Temática amorosa com influência clássica</p>
+                            
+                            <h4>Principais Autores</h4>
+                            <p><strong>Dom Dinis (1261-1325):</strong> Rei-Trovador, 137 cantigas preservadas</p>
+                            <p><strong>Paio Soares de Taveirós:</strong> Autor da primeira cantiga datada</p>
+                            <p><strong>Martin Codax:</strong> 7 cantigas de amigo com notação musical</p>
+                            <p><strong>João Zorro:</strong> Cantigas de amigo com forte lirismo</p>
+                            <p><strong>Gil Vicente (1465-1536):</strong> Pai do teatro português</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Gramática -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="gramaticaCard">
+                    <h3>Gramática - Classes de Palavras</h3>
+                    <p class="preview-text">Análise morfológica e sintática das classes gramaticais na língua portuguesa.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/classedaspalavras.webp" alt="Classes de Palavras" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Estrutura da Língua Portuguesa</h4>
+                            <p>As classes de palavras representam a categorização morfológica dos vocábulos da língua portuguesa, agrupando-os de acordo com suas características semânticas, morfológicas e sintáticas. O estudo das dez classes gramaticais é fundamental para a compreensão da estrutura e funcionamento do idioma.</p>
+                            
+                            <h4>Classes Variáveis</h4>
+                            <ul>
+                                <li><strong>Substantivo:</strong> Nomeia seres, objetos, lugares, sentimentos
+                                    <ul>
+                                        <li>Flexão: gênero (masculino/feminino), número (singular/plural)</li>
+                                        <li>Classificação: próprio/comum, concreto/abstrato, primitivo/derivado</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Artigo:</strong> Antecede o substantivo, determinando-o
+                                    <ul>
+                                        <li>Definidos: o, a, os, as</li>
+                                        <li>Indefinidos: um, uma, uns, umas</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Adjetivo:</strong> Caracteriza o substantivo
+                                    <ul>
+                                        <li>Flexão: gênero, número, grau (normal, comparativo, superlativo)</li>
+                                        <li>Locução adjetiva: grupo de palavras com valor de adjetivo</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Numeral:</strong> Indica quantidade, posição ou fração
+                                    <ul>
+                                        <li>Cardinais: um, dois, três...</li>
+                                        <li>Ordinais: primeiro, segundo, terceiro...</li>
+                                        <li>Fracionários: meio, terço, quarto...</li>
+                                        <li>Multiplicativos: dobro, triplo, quádruplo...</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Pronome:</strong> Substitui ou acompanha o substantivo
+                                    <ul>
+                                        <li>Pessoais: eu, tu, ele, nós, vós, eles</li>
+                                        <li>Possessivos: meu, teu, seu, nosso, vosso</li>
+                                        <li>Demonstrativos: este, esse, aquele</li>
+                                        <li>Relativos: que, quem, onde, cujo</li>
+                                        <li>Indefinidos: algum, nenhum, todo, certo</li>
+                                        <li>Interrogativos: que, qual, quanto</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Verbo:</strong> Expressa ação, estado ou fenômeno
+                                    <ul>
+                                        <li>Flexão: pessoa, número, tempo, modo, voz</li>
+                                        <li>Conjugação: 1ª (-ar), 2ª (-er), 3ª (-ir)</li>
+                                        <li>Formas nominais: infinitivo, gerúndio, particípio</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            
+                            <h4>Classes Invariáveis</h4>
+                            <p><strong>Advérbio:</strong> Modifica o verbo, adjetivo ou outro advérbio
+                                <ul>
+                                    <li>Lugar: aqui, ali, lá, perto, longe</li>
+                                    <li>Tempo: hoje, amanhã, sempre, nunca</li>
+                                    <li>Modo: bem, mal, rapidamente, devagar</li>
+                                    <li>Intensidade: muito, pouco, bastante, mais</li>
+                                    <li>Afirmação/Negação: sim, não, certamente</li>
+                                    <li>Dúvida: talvez, provavelmente, possivelmente</li>
+                                </ul>
+                            </p>
+                            <p><strong>Preposição:</strong> Estabelece relações entre palavras
+                                <ul>
+                                    <li>Essenciais: a, ante, após, até, com, contra, de, desde, em, entre, para, por, perante, sem, sob, sobre, trás</li>
+                                    <li>Acidentais: conforme, durante, exceto, mediante, salvo, segundo</li>
+                                </ul>
+                            </p>
+                            <p><strong>Conjunção:</strong> Liga orações ou termos de mesma função
+                                <ul>
+                                    <li>Coordenativas: e, mas, ou, pois, portanto</li>
+                                    <li>Subordinativas: que, se, porque, embora, quando</li>
+                                </ul>
+                            </p>
+                            <p><strong>Interjeição:</strong> Expressa emoções e sentimentos
+                                <ul>
+                                    <li>Alegria: oba!, viva!</li>
+                                    <li>Alerta: cuidado!, atenção!</li>
+                                    <li>Dor: ai!, ui!</li>
+                                    <li>Aplauso: bravo!, bis!</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Análise Morfológica e Sintática</h4>
+                            <p><strong>Diferença Fundamental:</strong> Morfologia estuda a palavra isolada; Sintaxe estuda a palavra no contexto da frase</p>
+                            <p><strong>Exemplo de Análise:</strong> "Os alunos estudaram diligentemente para a prova"</p>
+                            <p><strong>Aplicações:</strong> Redação, interpretação textual, aprendizado de idiomas</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Redação -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="redacaoCard">
+                    <h3>Redação - Texto Dissertativo</h3>
+                    <p class="preview-text">Produção de textos dissertativo-argumentativos seguindo a estrutura do ENEM.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/redação.webp" alt="Redação ENEM" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O Texto Dissertativo-Argumentativo</h4>
+                            <p>O texto dissertativo-argumentativo é um gênero textual que apresenta e defende um ponto de vista sobre determinado assunto, utilizando argumentos sólidos e estrutura lógica. No contexto do ENEM, essa modalidade exige domínio da norma culta, capacidade de organização textual e proposta de intervenção social.</p>
+                            
+                            <h4>Competências da Redação do ENEM</h4>
+                            <ul>
+                                <li><strong>Competência 1:</strong> Domínio da norma padrão da língua portuguesa</li>
+                                <li><strong>Competência 2:</strong> Compreensão da proposta e aplicação de conceitos</li>
+                                <li><strong>Competência 3:</strong> Seleção e organização de argumentos</li>
+                                <li><strong>Competência 4:</strong> Conhecimento dos mecanismos linguísticos</li>
+                                <li><strong>Competência 5:</strong> Elaboração de proposta de intervenção</li>
+                                <li><strong>Pontuação:</strong> Cada competência vale 200 pontos (total 1000)</li>
+                            </ul>
+                            
+                            <h4>Estrutura da Redação</h4>
+                            <p><strong>Introdução (1º parágrafo):</strong>
+                                <ul>
+                                    <li>Apresentação do tema e contextualização</li>
+                                    <li>Tese (ponto de vista a ser defendido)</li>
+                                    <li>Encaminhamento dos argumentos</li>
+                                    <li>Extensão: 4-7 linhas</li>
+                                </ul>
+                            </p>
+                            <p><strong>Desenvolvimento (2º e 3º parágrafos):</strong>
+                                <ul>
+                                    <li>Apresentação dos argumentos</li>
+                                    <li>Explicação detalhada de cada ponto</li>
+                                    <li>Exemplos e dados concretos</li>
+                                    <li>Conectivos para coesão</li>
+                                    <li>Extensão: 8-12 linhas cada</li>
+                                </ul>
+                            </p>
+                            <p><strong>Conclusão (4º parágrafo):</strong>
+                                <ul>
+                                    <li>Retomada da tese</li>
+                                    <li>Síntese dos argumentos</li>
+                                    <li>Proposta de intervenção detalhada</li>
+                                    <li>Extensão: 5-7 linhas</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Elementos da Proposta de Intervenção</h4>
+                            <p><strong>AGENTE:</strong> Quem vai executar a ação? (governo, escolas, famílias)</p>
+                            <p><strong>AÇÃO:</strong> O que será feito? (criar, implantar, promover)</p>
+                            <p><strong>MEIO/MODO:</strong> Como será feito? (através de leis, campanhas, projetos)</p>
+                            <p><strong>FINALIDADE:</strong> Para que será feito? (objetivo da intervenção)</p>
+                            <p><strong>DETALHAMENTO:</strong> Especificações da proposta</p>
+                            
+                            <h4>Técnicas de Argumentação</h4>
+                            <p><strong>Argumento por Autoridade:</strong> Citação de especialistas e dados oficiais</p>
+                            <p><strong>Argumento por Exemplificação:</strong> Casos concretos que comprovam a tese</p>
+                            <p><strong>Argumento por Comparação:</strong> Analogias e contrastes</p>
+                            <p><strong>Argumento de Causa e Consequência:</strong> Relações de causalidade</p>
+                            <p><strong>Dados Estatísticos:</strong> Números e pesquisas confiáveis</p>
+                            
+                            <h4>Conectivos e Coesão Textual</h4>
+                            <p><strong>Adição:</strong> além disso, ademais, outrossim</p>
+                            <p><strong>Contraste:</strong> no entanto, porém, contudo</p>
+                            <p><strong>Causa:</strong> pois, porque, já que</p>
+                            <p><strong>Consequência:</strong> portanto, assim, logo</p>
+                            <p><strong>Exemplificação:</strong> por exemplo, isto é, ou seja</p>
+                            <p><strong>Conclusão:</strong> enfim, em suma, dessarte</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LÍNGUA INGLESA -->
+        <section>
+            <h2>Língua Inglesa</h2>
+            <p>Desenvolvimento de habilidades comunicativas e compreensão da cultura anglófona.</p>
+            
+            <!-- Card Expansível - Comunicação Básica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="inglesBasicoCard">
+                    <h3>Inglês - Basic Communication</h3>
+                    <p class="preview-text">Desenvolvimento de habilidades básicas de comunicação oral e escrita em inglês.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../IMG/basic.png" alt="Inglês Básico" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Fundamentos da Comunicação em Inglês</h4>
+                            <p>O aprendizado do inglês básico foca no desenvolvimento das quatro habilidades linguísticas fundamentais: listening (compreensão oral), speaking (expressão oral), reading (leitura) e writing (escrita). Este nível inicial estabelece as bases para comunicação em situações cotidianas e compreensão de textos simples.</p>
+                            
+                            <h4>Saudações e Apresentações</h4>
+                            <ul>
+                                <li><strong>Cumprimentos Formais:</strong> Good morning, Good afternoon, Good evening</li>
+                                <li><strong>Cumprimentos Informais:</strong> Hello, Hi, Hey</li>
+                                <li><strong>Apresentações:</strong> My name is..., I'm..., Nice to meet you</li>
+                                <li><strong>Despedidas:</strong> Goodbye, See you later, Have a nice day</li>
+                                <li><strong>Perguntas Básicas:</strong> What's your name? How are you? Where are you from?</li>
+                            </ul>
+                            
+                            <h4>Verbo To Be e Pronomes Pessoais</h4>
+                            <p><strong>Pronomes:</strong> I, you, he, she, it, we, you, they</p>
+                            <p><strong>Verbo To Be (Presente):</strong>
+                                <ul>
+                                    <li>Afirmativa: I am, you are, he/she/it is, we/you/they are</li>
+                                    <li>Negativa: I'm not, you aren't, he isn't, etc.</li>
+                                    <li>Interrogativa: Am I? Are you? Is he? etc.</li>
+                                </ul>
+                            </p>
+                            <p><strong>Usos do To Be:</strong>
+                                <ul>
+                                    <li>Identificação: I am a student</li>
+                                    <li>Origem: She is from Brazil</li>
+                                    <li>Profissão: He is a doctor</li>
+                                    <li>Idade: I am 16 years old</li>
+                                    <li>Localização: The book is on the table</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Vocabulário Essencial</h4>
+                            <p><strong>Números (1-100):</strong> one, two, three... twenty, thirty... one hundred</p>
+                            <p><strong>Cores:</strong> red, blue, green, yellow, black, white, orange, purple</p>
+                            <p><strong>Família:</strong> mother, father, parents, brother, sister, children</p>
+                            <p><strong>Profissões:</strong> teacher, doctor, engineer, student, worker</p>
+                            <p><strong>Dias da Semana:</strong> Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</p>
+                            <p><strong>Meses:</strong> January, February, March, April, May, June, July, August, September, October, November, December</p>
+                            
+                            <h4>Estruturas Básicas</h4>
+                            <p><strong>There is/There are:</strong> Expressar existência</p>
+                            <p><strong>Have got/Has got:</strong> Expressar posse</p>
+                            <p><strong>Can/Can't:</strong> Expressar habilidade</p>
+                            <p><strong>Like + -ing:</strong> Expressar gostos</p>
+                            <p><strong>Present Simple:</strong> Rotinas e fatos permanentes</p>
+                            
+                            <h4>Situações Comunicativas</h4>
+                            <p><strong>No Restaurante:</strong> Ordering food, asking for the bill</p>
+                            <p><strong>Nas Compras:</strong> Asking prices, sizes, colors</p>
+                            <p><strong>No Hotel:</strong> Making reservations, asking for information</p>
+                            <p><strong>Direções:</strong> Asking and giving directions</p>
+                            <p><strong>Telefone:</strong> Basic phone conversations</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Verb Tenses -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="verbTensesCard">
+                    <h3>English Verb Tenses</h3>
+                    <p class="preview-text">Estudo dos tempos verbais em inglês e suas aplicações em diferentes contextos comunicativos.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../IMG/tenses.jpg" alt="Verb Tenses" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Sistema de Tempos Verbais em Inglês</h4>
+                            <p>O sistema de tempos verbais em inglês é organizado em presente, passado e futuro, cada um com formas simples, contínuas, perfeitas e perfeitas contínuas. O domínio desses tempos é essencial para expressar ações com precisão temporal e aspectual.</p>
+                            
+                            <h4>Present Tenses</h4>
+                            <p><strong>Present Simple:</strong>
+                                <ul>
+                                    <li>Uso: Rotinas, hábitos, verdades universais</li>
+                                    <li>Estrutura: Sujeito + verbo (he/she/it + -s)</li>
+                                    <li>Exemplo: "She works every day"</li>
+                                    <li>Advérbios: always, usually, often, sometimes, never</li>
+                                </ul>
+                            </p>
+                            <p><strong>Present Continuous:</strong>
+                                <ul>
+                                    <li>Uso: Ações no momento, planos futuros</li>
+                                    <li>Estrutura: Sujeito + am/is/are + verbo-ing</li>
+                                    <li>Exemplo: "They are studying now"</li>
+                                    <li>Advérbios: now, at the moment, currently</li>
+                                </ul>
+                            </p>
+                            <p><strong>Present Perfect:</strong>
+                                <ul>
+                                    <li>Uso: Experiências, ações com resultado no presente</li>
+                                    <li>Estrutura: Sujeito + have/has + particípio</li>
+                                    <li>Exemplo: "I have visited London"</li>
+                                    <li>Advérbios: ever, never, already, yet, just</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Past Tenses</h4>
+                            <p><strong>Past Simple:</strong>
+                                <ul>
+                                    <li>Uso: Ações concluídas no passado</li>
+                                    <li>Estrutura: Sujeito + verbo no passado</li>
+                                    <li>Exemplo: "He studied yesterday"</li>
+                                    <li>Advérbios: yesterday, last week, ago</li>
+                                </ul>
+                            </p>
+                            <p><strong>Past Continuous:</strong>
+                                <ul>
+                                    <li>Uso: Ações em progresso no passado</li>
+                                    <li>Estrutura: Sujeito + was/were + verbo-ing</li>
+                                    <li>Exemplo: "She was reading when I called"</li>
+                                    <li>Advérbios: while, when, as</li>
+                                </ul>
+                            </p>
+                            <p><strong>Past Perfect:</strong>
+                                <ul>
+                                    <li>Uso: Ação anterior a outra no passado</li>
+                                    <li>Estrutura: Sujeito + had + particípio</li>
+                                    <li>Exemplo: "They had finished before we arrived"</li>
+                                    <li>Advérbios: already, just, never, by the time</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Future Tenses</h4>
+                            <p><strong>Will Future:</strong>
+                                <ul>
+                                    <li>Uso: Decisões instantâneas, previsões</li>
+                                    <li>Estrutura: Sujeito + will + verbo</li>
+                                    <li>Exemplo: "I will help you"</li>
+                                </ul>
+                            </p>
+                            <p><strong>Going to Future:</strong>
+                                <ul>
+                                    <li>Uso: Planos e intenções</li>
+                                    <li>Estrutura: Sujeito + am/is/are + going to + verbo</li>
+                                    <li>Exemplo: "We are going to travel next month"</li>
+                                </ul>
+                            </p>
+                            <p><strong>Present Continuous (futuro):</strong>
+                                <ul>
+                                    <li>Uso: Planos já organizados</li>
+                                    <li>Estrutura: Sujeito + am/is/are + verbo-ing</li>
+                                    <li>Exemplo: "I'm meeting friends tonight"</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Narração de Histórias:</strong> Combinação de past simple e continuous</p>
+                            <p><strong>Entrevistas:</strong> Uso de present perfect para experiências</p>
+                            <p><strong>Planejamento:</strong> Going to para planos futuros</p>
+                            <p><strong>Descrições:</strong> Present simple para rotinas</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Reading Comprehension -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="readingCard">
+                    <h3>Reading and Text Interpretation</h3>
+                    <p class="preview-text">Desenvolvimento de estratégias de leitura e interpretação de diferentes gêneros textuais em inglês.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/interpreting.webp" alt="Reading Comprehension" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Estratégias de Leitura em Inglês</h4>
+                            <p>A compreensão leitora em inglês envolve o desenvolvimento de estratégias específicas para extrair significado de textos autênticos. Durante os três anos do ensino médio, trabalhamos com diferentes gêneros textuais e técnicas de interpretação que facilitam o entendimento e a análise crítica.</p>
+                            
+                            <h4>Tipos de Leitura</h4>
+                            <p><strong>Skimming:</strong>
+                                <ul>
+                                    <li>Objetivo: Obter ideia geral do texto</li>
+                                    <li>Técnica: Ler títulos, subtítulos, primeiro e último parágrafos</li>
+                                    <li>Aplicação: Identificar o tema principal rapidamente</li>
+                                </ul>
+                            </p>
+                            <p><strong>Scanning:</strong>
+                                <ul>
+                                    <li>Objetivo: Encontrar informações específicas</li>
+                                    <li>Técnica: Buscar palavras-chave, números, nomes próprios</li>
+                                    <li>Aplicação: Localizar dados em manuais, guias, artigos</li>
+                                </ul>
+                            </p>
+                            <p><strong>Intensive Reading:</strong>
+                                <ul>
+                                    <li>Objetivo: Compreensão detalhada</li>
+                                    <li>Técnica: Leitura cuidadosa, análise de vocabulário</li>
+                                    <li>Aplicação: Textos literários, instruções complexas</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Gêneros Textuais Trabalhados</h4>
+                            <p><strong>News Articles:</strong>
+                                <ul>
+                                    <li>Características: Lead paragraph, estrutura piramidal</li>
+                                    <li>Estratégias: Identificar 5W+H (Who, What, When, Where, Why, How)</li>
+                                    <li>Exemplo: Artigos do The Guardian, BBC News</li>
+                                </ul>
+                            </p>
+                            <p><strong>Short Stories:</strong>
+                                <ul>
+                                    <li>Características: Plot, characters, setting, conflict</li>
+                                    <li>Estratégias: Identificar elementos narrativos</li>
+                                    <li>Exemplo: Contos de Edgar Allan Poe, O. Henry</li>
+                                </ul>
+                            </p>
+                            <p><strong>Academic Texts:</strong>
+                                <ul>
+                                    <li>Características: Linguagem formal, estrutura argumentativa</li>
+                                    <li>Estratégias: Identificar tese e argumentos</li>
+                                    <li>Exemplo: Textos científicos, ensaios acadêmicos</li>
+                                </ul>
+                            </p>
+                            <p><strong>Social Media Posts:</strong>
+                                <ul>
+                                    <li>Características: Linguagem informal, abreviações</li>
+                                    <li>Estratégias: Compreender gírias e expressões idiomáticas</li>
+                                    <li>Exemplo: Twitter, Instagram, Facebook posts</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Estratégias de Vocabulário</h4>
+                            <p><strong>Context Clues:</strong> Inferir significado pelo contexto</p>
+                            <p><strong>Word Families:</strong> Estudar palavras relacionadas</p>
+                            <p><strong>Prefixes and Suffixes:</strong> Compreender formação de palavras</p>
+                            <p><strong>Collocations:</strong> Aprender combinações naturais</p>
+                            <p><strong>Idioms and Phrasal Verbs:</strong> Expressões idiomáticas comuns</p>
+                            
+                            <h4>Projetos Desenvolvidos</h4>
+                            <p><strong>Book Club:</strong> Leitura e discussão de obras literárias</p>
+                            <p><strong>News Analysis:</strong> Análise crítica de notícias internacionais</p>
+                            <p><strong>Creative Writing:</strong> Produção de contos e poemas em inglês</p>
+                            <p><strong>Research Projects:</strong> Investigação sobre temas diversos</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTES -->
+        <section>
+            <h2>Artes</h2>
+            <p>Exploração da expressão artística, história da arte e linguagens visuais.</p>
+            
+            <!-- Card Expansível - Modernismo -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="modernismoCard">
+                    <h3>Análise Literária - Modernismo Brasileiro</h3>
+                    <p class="preview-text">Estudo das obras de autores modernistas como Mário de Andrade e Oswald de Andrade.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/modernismo.jpeg" alt="Modernismo Brasileiro" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O Movimento Modernista no Brasil</h4>
+                            <p>O Modernismo brasileiro foi um movimento artístico e cultural que surgiu na década de 1920, buscando romper com as tradições acadêmicas e criar uma arte genuinamente brasileira. Marcado pela Semana de Arte Moderna de 1922, o movimento revolucionou a literatura, as artes plásticas, a música e a arquitetura no país.</p>
+                            
+                            <h4>Fases do Modernismo Brasileiro</h4>
+                            <ul>
+                                <li><strong>Primeira Fase (1922-1930):</strong> Fase heroica, de ruptura e experimentação</li>
+                                <li><strong>Segunda Fase (1930-1945):</strong> Fase de consolidação, romance regionalista</li>
+                                <li><strong>Terceira Fase (1945-1960):</strong> Geração de 45, busca de formalismo</li>
+                            </ul>
+                            
+                            <h4>Principais Características</h4>
+                            <p><strong>Ruptura com o Passado:</strong> Rejeição ao Parnasianismo e Academicismo</p>
+                            <p><strong>Nacionalismo Crítico:</strong> Valorização do Brasil real, não idealizado</p>
+                            <p><strong>Linguagem Coloquial:</strong> Abandono do linguajar rebuscado</p>
+                            <p><strong>Liberdade Formal:</strong> Verso livre, abandono das formas fixas</p>
+                            <p><strong>Humor e Ironia:</strong> Descontração e crítica social</p>
+                            <p><strong>Antropofagia Cultural:</strong> Digestão crítica das influências estrangeiras</p>
+                            
+                            <h4>Principais Autores e Obras</h4>
+                            <p><strong>Mário de Andrade (1893-1945):</strong>
+                                <ul>
+                                    <li>"Pauliceia Desvairada" (1922) - marco inicial da poesia modernista</li>
+                                    <li>"Macunaíma" (1928) - rapsódia sobre o herói sem nenhum caráter</li>
+                                    <li>"Amar, Verbo Intransitivo" (1927) - romance sobre educação sentimental</li>
+                                    <li>Características: erudição, pesquisa folclórica, experimentalismo</li>
+                                </ul>
+                            </p>
+                            <p><strong>Oswald de Andrade (1890-1954):</strong>
+                                <ul>
+                                    <li>"Memórias Sentimentais de João Miramar" (1924) - prosa fragmentária</li>
+                                    <li>"Pau-Brasil" (1925) - poesia de exportação</li>
+                                    <li>"Manifesto Antropófago" (1928) - proposta de digestão cultural</li>
+                                    <li>"Serafim Ponte Grande" (1933) - romance experimental</li>
+                                    <li>Características: ironia, humor, coloquialismo, irreverência</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Vanguardas Europeias -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="vanguardasCard">
+                    <h3>Vanguardas Europeias</h3>
+                    <p class="preview-text">Estudo dos movimentos de vanguarda que revolucionaram a arte no início do século XX.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/vanguarda.jpeg" alt="Vanguardas Europeias" class="card-image">
+                        <div class="expanded-text">
+                            <h4>As Revoluções Artísticas do Século XX</h4>
+                            <p>As Vanguardas Europeias foram movimentos artísticos que surgiram no início do século XX, caracterizados pela ruptura radical com as tradições artísticas estabelecidas. Esses movimentos buscavam novas formas de expressão que refletissem as transformações da sociedade industrial e os avanços tecnológicos.</p>
+                            
+                            <h4>Principais Movimentos de Vanguarda</h4>
+                            <p><strong>Futurismo (1909):</strong>
+                                <ul>
+                                    <li>Fundador: Filippo Tommaso Marinetti</li>
+                                    <li>Características: Culto à máquina, velocidade, dinamismo</li>
+                                    <li>Temas: Urbanismo, tecnologia, guerra</li>
+                                    <li>Artistas: Umberto Boccioni, Giacomo Balla</li>
+                                    <li>Influência no Brasil: Anita Malfatti</li>
+                                </ul>
+                            </p>
+                            <p><strong>Cubismo (1907):</strong>
+                                <ul>
+                                    <li>Fundadores: Pablo Picasso e Georges Braque</li>
+                                    <li>Características: Geometrização, múltiplos pontos de vista</li>
+                                    <li>Fases: Analítico e Sintético</li>
+                                    <li>Artistas: Juan Gris, Fernand Léger</li>
+                                    <li>Influência: Tarsila do Amaral (Brasil)</li>
+                                </ul>
+                            </p>
+                            <p><strong>Expressionismo (1905):</strong>
+                                <ul>
+                                    <li>Grupos: Die Brücke (A Ponte), Der Blaue Reiter (O Cavaleiro Azul)</li>
+                                    <li>Características: Subjetividade, distorção, cores intensas</li>
+                                    <li>Temas: Angústia, solidão, crítica social</li>
+                                    <li>Artistas: Edvard Munch, Wassily Kandinsky</li>
+                                    <li>Influência: Lasar Segall (Brasil)</li>
+                                </ul>
+                            </p>
+                            <p><strong>Dadaísmo (1916):</strong>
+                                <ul>
+                                    <li>Local de origem: Cabaret Voltaire, Zurique</li>
+                                    <li>Características: Irracionalidade, nonsense, antiarte</li>
+                                    <li>Técnicas: Colagem, ready-made, fotomontagem</li>
+                                    <li>Artistas: Tristan Tzara, Marcel Duchamp</li>
+                                    <li>Influência: Movimento antropofágico no Brasil</li>
+                                </ul>
+                            </p>
+                            <p><strong>Surrealismo (1924):</strong>
+                                <ul>
+                                    <li>Fundador: André Breton</li>
+                                    <li>Características: Subconsciente, sonhos, automatismo</li>
+                                    <li>Técnicas: Escrita automática, cadáver esquisito</li>
+                                    <li>Artistas: Salvador Dalí, René Magritte, Max Ernst</li>
+                                    <li>Influência: Ismael Nery (Brasil)</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Influência no Modernismo Brasileiro</h4>
+                            <p><strong>Anita Malfatti:</strong> Expressionismo em suas pinturas</p>
+                            <p><strong>Tarsila do Amaral:</strong> Cubismo na fase Pau-Brasil</p>
+                            <p><strong>Oswald de Andrade:</strong> Dadaísmo em sua produção literária</p>
+                            <p><strong>Manifesto Antropófago:</strong> Apropriação crítica das vanguardas</p>
+                            
+                            <h4>Legado das Vanguardas</h4>
+                            <p><strong>Arte Contemporânea:</strong> Bases para movimentos posteriores</p>
+                            <p><strong>Design e Publicidade:</strong> Influência nas artes aplicadas</p>
+                            <p><strong>Pensamento Crítico:</strong> Questionamento dos padrões estabelecidos</p>
+                            <p><strong>Liberdade Criativa:</strong> Expansão das possibilidades artísticas</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Movimentos Artísticos Europeus -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="movimentosEuropeusCard">
+                    <h3>Movimentos Artísticos Europeus</h3>
+                    <p class="preview-text">Análise dos principais movimentos artísticos que moldaram a cultura europeia do Renascimento ao Romantismo.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/romantismo.jpeg" alt="Arte Europeia" class="card-image">
+                        <div class="expanded-text">
+                            <h4>A Evolução da Arte Europeia</h4>
+                            <p>A arte europeia passou por transformações profundas desde o Renascimento até os movimentos modernos, refletindo mudanças sociais, políticas e filosóficas. Cada período desenvolveu características estéticas específicas que influenciaram a produção artística mundial.</p>
+                            
+                            <h4>Renascimento (Séculos XIV-XVI)</h4>
+                            <p><strong>Contexto Histórico:</strong> Humanismo, redescobrimento da cultura clássica</p>
+                            <p><strong>Características:</strong> Perspectiva, realismo, antropocentrismo</p>
+                            <p><strong>Artistas Principais:</strong>
+                                <ul>
+                                    <li>Leonardo da Vinci: Mona Lisa, A Última Ceia</li>
+                                    <li>Michelangelo: David, Capela Sistina</li>
+                                    <li>Rafael: Escola de Atenas, Madonas</li>
+                                    <li>Donatello: Esculturas em bronze</li>
+                                </ul>
+                            </p>
+                            <p><strong>Divisões:</strong> Trecento, Quattrocento, Cinquecento</p>
+                            
+                            <h4>Barroco (Século XVII)</h4>
+                            <p><strong>Contexto Histórico:</strong> Contrarreforma, absolutismo</p>
+                            <p><strong>Características:</strong> Dramatismo, contrastes, movimento</p>
+                            <p><strong>Artistas Principais:</strong>
+                                <ul>
+                                    <li>Caravaggio: Uso revolucionário do claro-escuro</li>
+                                    <li>Rembrandt: Retratos psicológicos</li>
+                                    <li>Velázquez: Pintura cortesã espanhola</li>
+                                    <li>Bernini: Esculturas dramáticas</li>
+                                </ul>
+                            </p>
+                            <p><strong>Variantes:</strong> Barroco italiano, espanhol, flamengo</p>
+                            
+                            <h4>Rococó (Século XVIII)</h4>
+                            <p><strong>Contexto Histórico:</strong> Aristocracia francesa, vida cortesã</p>
+                            <p><strong>Características:</strong> Elegância, cores suaves, temas galantes</p>
+                            <p><strong>Artistas Principais:</strong>
+                                <ul>
+                                    <li>Watteau: Festas campestres</li>
+                                    <li>Fragonard: Cenas íntimas e românticas</li>
+                                    <li>Boucher: Mitologia e pastoral</li>
+                                </ul>
+                            </p>
+                            <p><strong>Arquitetura:</strong> Ornamentação elaborada, assimetria</p>
+                            
+                            <h4>Neoclassicismo (Século XVIII-XIX)</h4>
+                            <p><strong>Contexto Histórico:</strong> Iluminismo, Revolução Francesa</p>
+                            <p><strong>Características:</strong> Razão, equilíbrio, modelos clássicos</p>
+                            <p><strong>Artistas Principais:</strong>
+                                <ul>
+                                    <li>Jacques-Louis David: Pintura histórica e política</li>
+                                    <li>Ingres: Retratos e nus académicos</li>
+                                    <li>Canova: Esculturas neoclássicas</li>
+                                </ul>
+                            </p>
+                            <p><strong>Influência:</strong> Academicismo, arte oficial</p>
+                            
+                            <h4>Romantismo (Século XIX)</h4>
+                            <p><strong>Contexto Histórico:</strong> Revoluções, nacionalismo</p>
+                            <p><strong>Características:</strong> Emoção, individualismo, natureza</p>
+                            <p><strong>Artistas Principais:</strong>
+                                <ul>
+                                    <li>Goya: Crítica social e pintura negra</li>
+                                    <li>Delacroix: Liberdade guiando o povo</li>
+                                    <li>Turner: Paisagens atmosféricas</li>
+                                    <li>Friedrich: Simbolismo e espiritualidade</li>
+                                </ul>
+                            </p>
+                            <p><strong>Temas:</strong> Nacionalismo, exotismo, sobrenatural</p>
+                            
+                            <h4>Influência no Brasil</h4>
+                            <p><strong>Missão Artística Francesa:</strong> Introdução do neoclassicismo</p>
+                            <p><strong>Academia Imperial de Belas Artes:</strong> Formação acadêmica</p>
+                            <p><strong>Artistas:</strong> Victor Meirelles, Pedro Américo</p>
+                            <p><strong>Legado:</strong> Bases para o modernismo brasileiro</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCAÇÃO FÍSICA -->
+        <section>
+            <h2>Educação Física</h2>
+            <p>Desenvolvimento corporal, práticas esportivas e promoção da saúde integral.</p>
+            
+            <!-- Card Expansível - Esportes Coletivos -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="esportesCard">
+                    <h3>Práticas Esportivas e Saúde</h3>
+                    <p class="preview-text">Desenvolvimento de habilidades motoras através de esportes coletivos e individuais.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/esporte.jpeg" alt="Esportes Coletivos" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Educação Física Escolar</h4>
+                            <p>A Educação Física no contexto escolar vai além da prática esportiva, sendo uma disciplina fundamental para o desenvolvimento integral do estudante. Ela trabalha habilidades motoras, cognitivas, sociais e afetivas, promovendo hábitos saudáveis que acompanharão o indivíduo por toda a vida.</p>
+                            
+                            <h4>Objetivos da Educação Física</h4>
+                            <ul>
+                                <li><strong>Desenvolvimento Motor:</strong> Coordenação, equilíbrio, agilidade, força</li>
+                                <li><strong>Saúde Física:</strong> Condicionamento cardiovascular, flexibilidade, composição corporal</li>
+                                <li><strong>Socialização:</strong> Trabalho em equipe, respeito às regras, fair play</li>
+                                <li><strong>Autoestima:</strong> Superação de limites, reconhecimento de capacidades</li>
+                                <li><strong>Cultura Esportiva:</strong> Conhecimento sobre diferentes modalidades</li>
+                            </ul>
+                            
+                            <h4>Esportes Coletivos Praticados</h4>
+                            <p><strong>Futsal/Futebol:</strong>
+                                <ul>
+                                    <li>Fundamentos: passe, chute, condução, domínio, drible</li>
+                                    <li>Sistemas táticos: 3x1, 4x0, defesa por zona</li>
+                                    <li>Regras básicas: impedimento, faltas, escanteio</li>
+                                    <li>Benefícios: desenvolvimento cardiovascular, coordenação, trabalho em equipe</li>
+                                </ul>
+                            </p>
+                            <p><strong>Voleibol:</strong>
+                                <ul>
+                                    <li>Fundamentos: saque, recepção, levantamento, ataque, bloqueio</li>
+                                    <li>Rotação: sistema de posicionamento</li>
+                                    <li>Regras: pontos por rally, três toques, rotação</li>
+                                    <li>Benefícios: desenvolvimento de reflexos, coordenação olho-mão, agilidade</li>
+                                </ul>
+                            </p>
+                            <p><strong>Basquetebol:</strong>
+                                <ul>
+                                    <li>Fundamentos: drible, passe, arremesso, rebote</li>
+                                    <li>Sistemas: defesa individual, zona press</li>
+                                    <li>Regras: tempo de posse, duplo drible, passos</li>
+                                    <li>Benefícios: desenvolvimento de agilidade, precisão, tomada de decisão rápida</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Ginásticas -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="ginasticasCard">
+                    <h3>Ginásticas e Expressão Corporal</h3>
+                    <p class="preview-text">Exploração das diferentes modalidades de ginástica e suas contribuições para o desenvolvimento físico.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/ginastica.jpeg" alt="Ginásticas" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O Universo da Ginástica</h4>
+                            <p>A ginástica compreende um conjunto de atividades físicas que desenvolvem força, flexibilidade, coordenação e consciência corporal. Durante o ensino médio, exploramos diferentes modalidades ginásticas que contribuem para o desenvolvimento integral dos estudantes.</p>
+                            
+                            <h4>Ginástica Artística</h4>
+                            <p><strong>Características:</strong> Precisão técnica, força, elegância</p>
+                            <p><strong>Aparelhos Masculinos:</strong>
+                                <ul>
+                                    <li>Solo: Sequências acrobáticas</li>
+                                    <li>Cavalo com alças: Movimentos circulares contínuos</li>
+                                    <li>Argolas: Força e estabilidade</li>
+                                    <li>Mesa de salto: Impulsão e acrobacias</li>
+                                    <li>Barras paralelas: Força e coordenação</li>
+                                    <li>Barra fixa: Giros e voos</li>
+                                </ul>
+                            </p>
+                            <p><strong>Aparelhos Femininos:</strong>
+                                <ul>
+                                    <li>Solo: Coreografia com música</li>
+                                    <li>Trave: Equilíbrio e concentração</li>
+                                    <li>Barras assimétricas: Transições e voos</li>
+                                    <li>Mesa de salto: Saltos acrobáticos</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Ginástica Rítmica</h4>
+                            <p><strong>Características:</strong> Graça, musicalidade, manipulação de aparelhos</p>
+                            <p><strong>Aparelhos:</strong>
+                                <ul>
+                                    <li>Corda: Saltos e balanços</li>
+                                    <li>Arco: Rolações e passagens</li>
+                                    <li>Bola: Rolamentos e equilíbrios</li>
+                                    <li>Maças: Movimentos simétricos</li>
+                                    <li>Fita: Espirais e ondas</li>
+                                </ul>
+                            </p>
+                            <p><strong>Elementos Fundamentais:</strong> Saltos, equilíbrios, pivôs, flexibilidades</p>
+                            
+                            <h4>Ginástica de Trampolim</h4>
+                            <p><strong>Características:</strong> Altura, controle corporal, acrobacias aéreas</p>
+                            <p><strong>Modalidades:</strong>
+                                <ul>
+                                    <li>Trampolim individual: Sequências de 10 elementos</li>
+                                    <li>Duplo-mini tramp: Dois saltos consecutivos</li>
+                                    <li>Tumbling: Série acrobática em pista</li>
+                                </ul>
+                            </p>
+                            <p><strong>Elementos Básicos:</strong> Mortais, piruetas, posições corporais</p>
+                            
+                            <h4>Ginástica para Todos</h4>
+                            <p><strong>Conceito:</strong> Ginástica inclusiva, sem caráter competitivo</p>
+                            <p><strong>Atividades Desenvolvidas:</strong>
+                                <ul>
+                                    <li>Ginástica geral: Coreografias coletivas</li>
+                                    <li>Expressão corporal: Consciência do movimento</li>
+                                    <li>Acrobacias em grupo: Construções humanas</li>
+                                    <li>Dança e movimento: Integração artística</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Benefícios das Ginásticas</h4>
+                            <p><strong>Físicos:</strong> Desenvolvimento muscular, flexibilidade, coordenação</p>
+                            <p><strong>Cognitivos:</strong> Concentração, memória sequencial, planejamento</p>
+                            <p><strong>Sociais:</strong> Trabalho em equipe, disciplina, respeito</p>
+                            <p><strong>Emocionais:</strong> Autoconfiança, superação, autoestima</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- NOVO CARD - Saúde e Qualidade de Vida -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="saudeCard">
+                    <h3>Saúde e Qualidade de Vida</h3>
+                    <p class="preview-text">Reflexões sobre a importância da atividade física para a saúde integral e qualidade de vida.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/saude.jpeg" alt="Saúde e Qualidade de Vida" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Educação Física e Promoção da Saúde</h4>
+                            <p>A Educação Física no ensino médio vai além do desenvolvimento de habilidades esportivas, abordando conceitos fundamentais sobre saúde, qualidade de vida e bem-estar integral. Durante os três anos, desenvolvemos projetos que relacionam atividade física, alimentação e saúde mental.</p>
+                            
+                            <h4>Pilares da Saúde Integral</h4>
+                            <p><strong>Saúde Física:</strong>
+                                <ul>
+                                    <li>Atividade física regular: 150-300 minutos semanais</li>
+                                    <li>Alimentação balanceada: Pirâmide alimentar adaptada</li>
+                                    <li>Sono de qualidade: 8-10 horas por noite</li>
+                                    <li>Prevenção de doenças: Check-ups regulares</li>
+                                </ul>
+                            </p>
+                            <p><strong>Saúde Mental:</strong>
+                                <ul>
+                                    <li>Gestão do estresse: Técnicas de relaxamento</li>
+                                    <li>Equilíbrio emocional: Autoconhecimento</li>
+                                    <li>Qualidade de vida: Satisfação pessoal</li>
+                                    <li>Relacionamentos saudáveis: Habilidades sociais</li>
+                                </ul>
+                            </p>
+                            <p><strong>Saúde Social:</strong>
+                                <ul>
+                                    <li>Integração comunitária: Participação social</li>
+                                    <li>Ambiente saudável: Espaços de convivência</li>
+                                    <li>Atividades coletivas: Esportes e danças</li>
+                                    <li>Voluntariado: Engajamento social</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Projetos Desenvolvidos</h4>
+                            <p><strong>Semana da Saúde:</strong>
+                                <ul>
+                                    <li>Palestras sobre nutrição e exercício</li>
+                                    <li>Oficinas de primeiros socorros</li>
+                                    <li>Avaliações físicas básicas</li>
+                                    <li>Atividades práticas de relaxamento</li>
+                                </ul>
+                            </p>
+                            <p><strong>Projeto Alimentação Saudável:</strong>
+                                <ul>
+                                    <li>Análise de rótulos nutricionais</li>
+                                    <li>Preparação de lanches saudáveis</li>
+                                    <li>Educação sobre transtornos alimentares</li>
+                                    <li>Importância da hidratação</li>
+                                </ul>
+                            </p>
+                            <p><strong>Gincana do Bem-Estar:</strong>
+                                <ul>
+                                    <li>Desafios de atividade física</li>
+                                    <li>Competições de conhecimento sobre saúde</li>
+                                    <li>Atividades de integração</li>
+                                    <li>Premiação por hábitos saudáveis</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Atividade Física na Adolescência</h4>
+                            <p><strong>Benefícios Imediatos:</strong>
+                                <ul>
+                                    <li>Melhora do condicionamento cardiovascular</li>
+                                    <li>Desenvolvimento muscular e ósseo</li>
+                                    <li>Controle do peso corporal</li>
+                                    <li>Melhora da postura</li>
+                                </ul>
+                            </p>
+                            <p><strong>Benefícios a Longo Prazo:</strong>
+                                <ul>
+                                    <li>Prevenção de doenças crônicas</li>
+                                    <li>Manutenção da capacidade funcional</li>
+                                    <li>Qualidade de vida na idade adulta</li>
+                                    <li>Envelhecimento saudável</li>
+                                </ul>
+                            </p>
+                            
+                            <h4>Indicadores de Qualidade de Vida</h4>
+                            <p><strong>Físicos:</strong> Níveis de energia, resistência, flexibilidade</p>
+                            <p><strong>Emocionais:</strong> Autoestima, controle emocional, satisfação</p>
+                            <p><strong>Sociais:</strong> Relacionamentos, participação, apoio social</p>
+                            <p><strong>Ambientais:</strong> Acesso a espaços, segurança, recursos</p>
+                            
+                            <h4>Legado do Ensino Médio</h4>
+                            <p><strong>Hábitos Consolidados:</strong> Prática regular de exercícios</p>
+                            <p><strong>Conhecimento Aplicado:</strong> Noções de nutrição e saúde</p>
+                            <p><strong>Consciência Corporal:</strong> Autopercepção e cuidados</p>
+                            <p><strong>Valores:</strong> Respeito, cooperação, perseverança</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Portfólio - Desenvolvido por Arthur Molina</p>
+    </footer>
+
+    <script src="../Script/script.js"></script>
+</body>
+</html>

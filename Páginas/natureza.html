@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciências da Natureza - Meu Portfólio</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Ciências da Natureza</h1>
+        <nav>
+            <a href="../index.php">Início</a>
+            <a href="ti.html">T.I.</a>
+            <a href="humanas.html">Humanas</a>
+            <a href="matematica.html">Matemática</a>
+            <a href="linguagens.html">Linguagens</a> 
+        </nav>
+    </header>
+
+    <main>
+        <!-- FÍSICA -->
+        <section>
+            <h2>Física</h2>
+            <p>Estudos sobre as leis do universo, matéria, energia e suas interações.</p>
+            
+            <!-- Card Expansível - Cinemática -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="cinematicaCard">
+                    <h3>Cinemática - Movimento Uniforme</h3>
+                    <p class="preview-text">Estudo dos conceitos básicos de movimento, velocidade e aceleração com experimentos práticos.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/cinemática.png" alt="Cinemática" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Cinemática?</h4>
+                            <p>A Cinemática é o ramo da Física que estuda o movimento dos corpos sem considerar as causas desse movimento. Ela descreve como os objetos se movem através de conceitos como posição, velocidade, aceleração e tempo, fornecendo as ferramentas matemáticas para prever trajetórias e comportamentos de sistemas em movimento.</p>
+                            
+                            <h4>Conceitos Fundamentais</h4>
+                            <ul>
+                                <li><strong>Posição (s):</strong> Localização do objeto em relação a um referencial</li>
+                                <li><strong>Deslocamento (Δs):</strong> Variação da posição do objeto</li>
+                                <li><strong>Velocidade (v):</strong> Taxa de variação da posição com o tempo</li>
+                                <li><strong>Aceleração (a):</strong> Taxa de variação da velocidade com o tempo</li>
+                                <li><strong>Tempo (t):</strong> Variável independente que mede a duração do movimento</li>
+                            </ul>
+                            
+                            <h4>Movimento Uniforme (MU)</h4>
+                            <p>No Movimento Uniforme, a velocidade do corpo permanece constante ao longo do tempo. Isso significa que o objeto percorre distâncias iguais em intervalos de tempo iguais.</p>
+                            <p><strong>Equação Horária do MU:</strong> s = s₀ + v·t</p>
+                            <p>Onde: s = posição final, s₀ = posição inicial, v = velocidade, t = tempo</p>
+                            
+                            <h4>Movimento Uniformemente Variado (MUV)</h4>
+                            <p>No Movimento Uniformemente Variado, a aceleração é constante e diferente de zero, resultando em uma variação uniforme da velocidade.</p>
+                            <p><strong>Equações do MUV:</strong></p>
+                            <p>v = v₀ + a·t (Função horária da velocidade)</p>
+                            <p>s = s₀ + v₀·t + (a·t²)/2 (Função horária da posição)</p>
+                            <p>v² = v₀² + 2·a·Δs (Equação de Torricelli)</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Queda Livre:</strong> Movimento de corpos sob ação exclusiva da gravidade</p>
+                            <p><strong>Lançamento Vertical:</strong> Corpos arremessados para cima ou para baixo</p>
+                            <p><strong>Movimento de Projéteis:</strong> Combinação de MU horizontal e MUV vertical</p>
+                            <p><strong>Tráfego Veicular:</strong> Cálculo de distâncias de frenagem e tempo de viagem</p>
+                            
+                            <h4>Experimentos Realizados</h4>
+                            <p><strong>Plano Inclinado:</strong> Medição de aceleração em diferentes ângulos</p>
+                            <p><strong>Queda de Corpos:</strong> Determinação da aceleração da gravidade</p>
+                            <p><strong>Pêndulo Simples:</strong> Estudo do movimento harmônico</p>
+                            <p><strong>Carrinho de Ar:</strong> Análise do movimento com atrito reduzido</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Termodinâmica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="termodinamicaCard">
+                    <h3>Termodinâmica - Leis e Aplicações</h3>
+                    <p class="preview-text">Investigação das leis da termodinâmica e suas aplicações em máquinas térmicas e refrigeração.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/termodinamica.webp" alt="Termodinâmica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Termodinâmica?</h4>
+                            <p>A Termodinâmica é o ramo da Física que estuda as relações entre calor, trabalho, temperatura e energia. Ela descreve como a energia térmica é transferida e transformada, governando desde processos biológicos até o funcionamento de motores e usinas de energia.</p>
+                            
+                            <h4>Leis da Termodinâmica</h4>
+                            <ul>
+                                <li><strong>Primeira Lei:</strong> Conservação da energia - "A energia não pode ser criada nem destruída, apenas transformada"</li>
+                                <li><strong>Segunda Lei:</strong> Entropia - "A entropia de um sistema isolado sempre aumenta"</li>
+                                <li><strong>Terceira Lei:</strong> Zero absoluto - "É impossível alcançar o zero absoluto por processos físicos"</li>
+                                <li><strong>Lei Zero:</strong> Equilíbrio térmico - "Se dois sistemas estão em equilíbrio térmico com um terceiro, estão em equilíbrio entre si"</li>
+                            </ul>
+                            
+                            <h4>Conceitos Fundamentais</h4>
+                            <p><strong>Calor (Q):</strong> Energia transferida devido à diferença de temperatura</p>
+                            <p><strong>Trabalho (W):</strong> Energia transferida através de forças mecânicas</p>
+                            <p><strong>Energia Interna (U):</strong> Soma de todas as energias microscópicas de um sistema</p>
+                            <p><strong>Entropia (S):</strong> Medida da desordem ou aleatoriedade de um sistema</p>
+                            <p><strong>Temperatura (T):</strong> Medida da energia cinética média das partículas</p>
+                            
+                            <h4>Máquinas Térmicas</h4>
+                            <p><strong>Motor a Combustão:</strong> Converte energia química em trabalho mecânico</p>
+                            <p><strong>Turbina a Vapor:</strong> Usa vapor superaquecido para gerar eletricidade</p>
+                            <p><strong>Motor Stirling:</strong> Motor de combustão externa de alta eficiência</p>
+                            <p><strong>Ciclo de Carnot:</strong> Ciclo termodinâmico ideal com máxima eficiência</p>
+                            
+                            <h4>Sistemas de Refrigeração</h4>
+                            <p><strong>Geladeira Doméstica:</strong> Remove calor do interior para o exterior</p>
+                            <p><strong>Ar Condicionado:</strong> Controla temperatura e umidade do ar</p>
+                            <p><strong>Bomba de Calor:</strong> Sistema reversível para aquecimento e resfriamento</p>
+                            <p><strong>Criogenia:</strong> Produção e manutenção de temperaturas extremamente baixas</p>
+                            
+                            <h4>Aplicações no Cotidiano</h4>
+                            <p><strong>Motores de Automóveis:</strong> Conversão de energia térmica em movimento</p>
+                            <p><strong>Usinas de Energia:</strong> Geração de eletricidade a partir de calor</p>
+                            <p><strong>Sistemas de Aquecimento:</strong> Transferência de calor para ambientes</p>
+                            <p><strong>Processos Industriais:</strong> Controle térmico em fabricação e produção</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Ondulatória -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="ondulatoriaCard">
+                    <h3>Ondulatória e Acústica</h3>
+                    <p class="preview-text">Análise das propriedades das ondas sonoras e experimentos com frequência e ressonância.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/ondulatoria.webp" alt="Ondulatória" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Ondulatória?</h4>
+                            <p>A Ondulatória é o ramo da Física que estuda as ondas e suas propriedades. Ondas são perturbações que se propagam no espaço transportando energia sem transportar matéria. Elas podem ser mecânicas (som) ou eletromagnéticas (luz), e são fundamentais para compreender fenômenos como som, luz, terremotos e telecomunicações.</p>
+                            
+                            <h4>Propriedades das Ondas</h4>
+                            <ul>
+                                <li><strong>Amplitude (A):</strong> Máximo deslocamento da onda a partir da posição de equilíbrio</li>
+                                <li><strong>Comprimento de Onda (λ):</strong> Distância entre dois pontos equivalentes consecutivos</li>
+                                <li><strong>Frequência (f):</strong> Número de oscilações por unidade de tempo (Hz)</li>
+                                <li><strong>Período (T):</strong> Tempo para uma oscilação completa (T = 1/f)</li>
+                                <li><strong>Velocidade (v):</strong> Rapidez de propagação da onda (v = λ·f)</li>
+                            </ul>
+                            
+                            <h4>Tipos de Ondas</h4>
+                            <p><strong>Ondas Mecânicas:</strong> Requerem meio material para se propagar (som, ondas em cordas)</p>
+                            <p><strong>Ondas Eletromagnéticas:</strong> Podem se propagar no vácuo (luz, rádio, raios-X)</p>
+                            <p><strong>Ondas Transversais:</strong> Vibração perpendicular à direção de propagação</p>
+                            <p><strong>Ondas Longitudinais:</strong> Vibração paralela à direção de propagação (som)</p>
+                            <p><strong>Ondas Estacionárias:</strong> Resultam da interferência de ondas com mesma frequência</p>
+                            
+                            <h4>Fenômenos Ondulatórios</h4>
+                            <p><strong>Reflexão:</strong> Onda retorna ao meio de origem ao encontrar obstáculo</p>
+                            <p><strong>Refração:</strong> Mudança de direção ao passar para outro meio</p>
+                            <p><strong>Difração:</strong> Espalhamento da onda ao encontrar obstáculos</p>
+                            <p><strong>Interferência:</strong> Sobreposição de duas ou mais ondas</p>
+                            <p><strong>Ressonância:</strong> Aumento da amplitude quando a frequência coincide com a natural do sistema</p>
+                            
+                            <h4>Acústica - O Som</h4>
+                            <p><strong>Propagação do Som:</strong> Ondas longitudinais que requerem meio material</p>
+                            <p><strong>Características do Som:</strong> Altura (frequência), intensidade (amplitude) e timbre (forma de onda)</p>
+                            <p><strong>Efeito Doppler:</strong> Variação da frequência percebida devido ao movimento relativo</p>
+                            <p><strong>Batimentos:</strong> Interferência de sons com frequências ligeiramente diferentes</p>
+                            <p><strong>Ultrassom e Infrassom:</strong> Sons acima e abaixo da faixa audível humana</p>
+                            
+                            <h4>Aplicações Tecnológicas</h4>
+                            <p><strong>Sonar:</strong> Navegação e detecção submarina usando ultrassom</p>
+                            <p><strong>Ultrassonografia:</strong> Exames médicos por imagem com ondas sonoras</p>
+                            <p><strong>Acústica Arquitetônica:</strong> Projeto de salas para melhor qualidade sonora</p>
+                            <p><strong>Telecomunicações:</strong> Transmissão de informações por ondas de rádio</p>
+                            <p><strong>Instrumentos Musicais:</strong> Princípios de ondas estacionárias e ressonância</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUÍMICA -->
+        <section>
+            <h2>Química</h2>
+            <p>Estudos sobre a composição, estrutura, propriedades e transformações da matéria.</p>
+            
+            <!-- Card Expansível - Tabela Periódica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="tabelaPeriodicaCard">
+                    <h3>Química - Tabela Periódica</h3>
+                    <p class="preview-text">Análise da estrutura atômica, propriedades periódicas e classificação dos elementos químicos.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/tabela.webp" alt="Tabela Periódica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>A Organização dos Elementos Químicos</h4>
+                            <p>A Tabela Periódica é uma disposição sistemática dos elementos químicos ordenados por seu número atômico, configuração eletrônica e propriedades químicas recorrentes. Desenvolvida principalmente por Dmitri Mendeleev em 1869, ela permite prever características e comportamentos dos elementos com base em sua posição.</p>
+                            
+                            <h4>Estrutura da Tabela Periódica</h4>
+                            <ul>
+                                <li><strong>Períodos:</strong> Linhas horizontais (7 no total)</li>
+                                <li><strong>Grupos/Famílias:</strong> Colunas verticais (18 no total)</li>
+                                <li><strong>Metais:</strong> Lado esquerdo e centro (aproximadamente 80% dos elementos)</li>
+                                <li><strong>Não-Metais:</strong> Lado direito (incluindo gases nobres)</li>
+                                <li><strong>Semimetais:</strong> Linha diagonal entre metais e não-metais</li>
+                            </ul>
+                            
+                            <h4>Propriedades Periódicas</h4>
+                            <p><strong>Raio Atômico:</strong> Aumenta de cima para baixo e da direita para a esquerda</p>
+                            <p><strong>Energia de Ionização:</strong> Energia necessária para remover um elétron</p>
+                            <p><strong>Afinidade Eletrônica:</strong> Energia liberada ao adicionar um elétron</p>
+                            <p><strong>Eletronegatividade:</strong> Capacidade de atrair elétrons em ligações</p>
+                            <p><strong>Caráter Metálico:</strong> Aumenta de cima para baixo e da direita para a esquerda</p>
+                            
+                            <h4>Famílias Importantes</h4>
+                            <p><strong>Metais Alcalinos (Grupo 1):</strong> Li, Na, K, Rb, Cs, Fr - muito reativos</p>
+                            <p><strong>Metais Alcalino-Terrosos (Grupo 2):</strong> Be, Mg, Ca, Sr, Ba, Ra</p>
+                            <p><strong>Halogênios (Grupo 17):</strong> F, Cl, Br, I, At - formam sais com metais</p>
+                            <p><strong>Gases Nobres (Grupo 18):</strong> He, Ne, Ar, Kr, Xe, Rn - baixa reatividade</p>
+                            <p><strong>Elementos de Transição (Grupos 3-12):</strong> Metais com múltiplos estados de oxidação</p>
+                            
+                            <h4>Configuração Eletrônica</h4>
+                            <p>A distribuição dos elétrons nos subníveis de energia explica a periodicidade das propriedades:</p>
+                            <p><strong>Camadas (K, L, M, N...):</strong> Níveis de energia principais</p>
+                            <p><strong>Subníveis (s, p, d, f):</strong> Formas dos orbitais atômicos</p>
+                            <p><strong>Princípio de Aufbau:</strong> Preenchimento dos orbitais do menor para o maior energia</p>
+                            <p><strong>Regra de Hund:</strong> Máxima multiplicidade nos orbitais degenerados</p>
+                            <p><strong>Princípio de Exclusão de Pauli:</strong> Dois elétrons não podem ter os quatro números quânticos iguais</p>
+                            
+                            <h4>Aplicações Práticas</h4>
+                            <p><strong>Previsão de Reatividade:</strong> Metais alcalinos são mais reativos que transição</p>
+                            <p><strong>Projeto de Materiais:</strong> Seleção de elementos com propriedades específicas</p>
+                            <p><strong>Química Medicinal:</strong> Desenvolvimento de fármacos baseados em propriedades periódicas</p>
+                            <p><strong>Tecnologia de Baterias:</strong> Uso de lítio, níquel e cobalto em baterias recarregáveis</p>
+                            <p><strong>Catalisadores Industriais:</strong> Metais de transição em processos químicos</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Química Orgânica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="quimicaOrganicaCard">
+                    <h3>Química Orgânica - Hidrocarbonetos</h3>
+                    <p class="preview-text">Estudo das cadeias carbônicas, nomenclatura e propriedades dos compostos orgânicos.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/hidrocarbonetos.jpg" alt="Química Orgânica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Química Orgânica?</h4>
+                            <p>A Química Orgânica é o ramo da química que estuda os compostos de carbono, com exceção de alguns como carbonatos, cianetos e óxidos de carbono. O carbono possui propriedades únicas que permitem formar milhões de compostos diferentes, tornando a química orgânica fundamental para a vida e para a indústria moderna.</p>
+                            
+                            <h4>Características do Átomo de Carbono</h4>
+                            <ul>
+                                <li><strong>Tetravalência:</strong> Forma quatro ligações covalentes</li>
+                                <li><strong>Ligações Múltiplas:</strong> Pode formar ligações simples, duplas e triplas</li>
+                                <li><strong>Catenção:</strong> Capacidade de formar cadeias com outros átomos de carbono</li>
+                                <li><strong>Hibridização:</strong> sp³ (tetraédrica), sp² (trigonal plana), sp (linear)</li>
+                                <li><strong>Isomeria:</strong> Diferentes compostos com mesma fórmula molecular</li>
+                            </ul>
+                            
+                            <h4>Classificação dos Hidrocarbonetos</h4>
+                            <p><strong>Alcanos:</strong> Cadeias abertas saturadas (apenas ligações simples)</p>
+                            <p><strong>Alcenos:</strong> Possuem pelo menos uma ligação dupla entre carbonos</p>
+                            <p><strong>Alcinos:</strong> Possuem pelo menos uma ligação tripla entre carbonos</p>
+                            <p><strong>Cicloalcanos:</strong> Cadeias fechadas saturadas</p>
+                            <p><strong>Aromáticos:</strong> Possuem anel benzênico na estrutura</p>
+                            
+                            <h4>Nomenclatura IUPAC</h4>
+                            <p><strong>Prefixo:</strong> Indica o número de carbonos (met-, et-, prop-, but-, etc.)</p>
+                            <p><strong>Infixo:</strong> Tipo de ligação (-an- para simples, -en- para dupla, -in- para tripla)</p>
+                            <p><strong>Sufixo:</strong> Classe funcional (-o para hidrocarbonetos)</p>
+                            <p><strong>Exemplos:</strong> Metano (CH₄), Eteno (C₂H₄), Propino (C₃H₄)</p>
+                            <p><strong>Ramificações:</strong> Radicais alquila (metil-, etil-, propil-, etc.)</p>
+                            
+                            <h4>Propriedades Físicas</h4>
+                            <p><strong>Pontos de Fusão e Ebulição:</strong> Aumentam com a massa molecular</p>
+                            <p><strong>Solubilidade:</strong> São apolares, solúveis em solventes apolares</p>
+                            <p><strong>Densidade:</strong> Menores que a da água (flutuam)</p>
+                            <p><strong>Estados Físicos:</strong> C1-C4 gases, C5-C17 líquidos, C18+ sólidos</p>
+                            
+                            <h4>Reatividade e Aplicações</h4>
+                            <p><strong>Combustão:</strong> Reação com oxigênio liberando energia (gasolina, gás natural)</p>
+                            <p><strong>Cracking:</strong> Quebra de moléculas grandes em menores (refino de petróleo)</p>
+                            <p><strong>Polimerização:</strong> Formação de polímeros a partir de monômeros (plásticos)</p>
+                            <p><strong>Matéria-Prima:</strong> Produção de solventes, plásticos, fibras e fármacos</p>
+                            <p><strong>Biocombustíveis:</strong> Etanol e biodiesel como alternativas energéticas</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Eletroquímica -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="eletroquimicaCard">
+                    <h3>Experimento de Eletroquímica</h3>
+                    <p class="preview-text">Montagem de pilha caseira e estudo das reações de oxirredução envolvidas no processo.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/eletroquimica.webp" alt="Eletroquímica" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Eletroquímica?</h4>
+                            <p>A Eletroquímica é o ramo da química que estuda as relações entre reações químicas e energia elétrica. Ela envolve processos onde ocorrem transferências de elétrons (reações de oxirredução) e pode ser dividida em dois campos principais: células galvânicas (que produzem eletricidade) e células eletrolíticas (que consomem eletricidade).</p>
+                            
+                            <h4>Conceitos Fundamentais</h4>
+                            <ul>
+                                <li><strong>Oxidação:</strong> Perda de elétrons (aumento do NOX)</li>
+                                <li><strong>Redução:</strong> Ganho de elétrons (diminuição do NOX)</li>
+                                <li><strong>Agente Oxidante:</strong> Espécie que causa oxidação, sendo ela mesma reduzida</li>
+                                <li><strong>Agente Redutor:</strong> Espécie que causa redução, sendo ela mesma oxidada</li>
+                                <li><strong>Pilha Galvânica:</strong> Dispositivo que converte energia química em elétrica</li>
+                            </ul>
+                            
+                            <h4>Pilha de Daniell - Experimento Prático</h4>
+                            <p><strong>Materiais Utilizados:</strong> Placa de zinco, placa de cobre, solução de CuSO₄, solução de ZnSO₄, ponte salina, fios condutores, voltímetro</p>
+                            <p><strong>Montagem:</strong> Eletrodo de Zn em ZnSO₄ (ânodo) e eletrodo de Cu em CuSO₄ (cátodo)</p>
+                            <p><strong>Reações:</strong></p>
+                            <p>Ânodo (oxidação): Zn(s) → Zn²⁺(aq) + 2e⁻</p>
+                            <p>Cátodo (redução): Cu²⁺(aq) + 2e⁻ → Cu(s)</p>
+                            <p>Global: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)</p>
+                            <p><strong>DDP Medida:</strong> Aproximadamente 1,1V</p>
+                            
+                            <h4>Série Eletroquímica</h4>
+                            <p>A série eletroquímica ordena os metais por seu potencial de redução padrão:</p>
+                            <p><strong>Metais de Maior Potencial:</strong> Au, Ag, Cu, H₂, Pb, Sn, Ni, Fe, Zn, Al, Mg, Na, K</p>
+                            <p><strong>Regra Prática:</strong> Metal com menor potencial reduz o íon do metal com maior potencial</p>
+                            <p><strong>Aplicação:</strong> Previsão de reações espontâneas em pilhas</p>
+                            
+                            <h4>Aplicações Tecnológicas</h4>
+                            <p><strong>Baterias Recarregáveis:</strong> Íon-lítio, níquel-cádmio, chumbo-ácido</p>
+                            <p><strong>Pilhas Alcalinas:</strong> Zn/MnO₂ com eletrólito básico</p>
+                            <p><strong>Eletrodeposição:</strong> Galvanoplastia para revestimento metálico</p>
+                            <p><strong>Proteção Catódica:</strong> Prevenção da corrosão em estruturas metálicas</p>
+                            <p><strong>Células a Combustível:</strong> Conversão direta de energia química em elétrica</p>
+                            
+                            <h4>Importância Ambiental</h4>
+                            <p><strong>Reciclagem de Baterias:</strong> Recuperação de metais pesados</p>
+                            <p><strong>Tratamento de Efluentes:</strong> Remoção eletroquímica de poluentes</p>
+                            <p><strong>Energia Limpa:</strong> Desenvolvimento de baterias para veículos elétricos</p>
+                            <p><strong>Corrosão:</strong> Estudo e prevenção da degradação de materiais</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIOLOGIA -->
+        <section>
+            <h2>Biologia</h2>
+            <p>Estudos sobre a vida, organismos, processos biológicos e relações ecológicas.</p>
+            
+            <!-- Card Expansível - Biologia Celular -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="biologiaCelularCard">
+                    <h3>Biologia Celular</h3>
+                    <p class="preview-text">Estudo da estrutura e função das células, observação microscópica e diferenças entre procariotos e eucariotos.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/biologia-celular.webp" alt="Biologia Celular" class="card-image">
+                        <div class="expanded-text">
+                            <h4>A Teoria Celular</h4>
+                            <p>A Biologia Celular estuda a estrutura, função e comportamento das células, as unidades fundamentais da vida. A teoria celular, desenvolvida por Schleiden, Schwann e Virchow, estabelece que: todos os seres vivos são compostos por células; a célula é a menor unidade da vida; e todas as células surgem de células preexistentes.</p>
+                            
+                            <h4>Tipos de Células</h4>
+                            <ul>
+                                <li><strong>Procariotos:</strong> Sem núcleo definido (bactérias e arqueas)</li>
+                                <li><strong>Eucariotos:</strong> Com núcleo definido (protistas, fungos, plantas, animais)</li>
+                                <li><strong>Animais:</strong> Sem parede celular, com centríolos</li>
+                                <li><strong>Vegetais:</strong> Com parede celular, cloroplastos e vacúolo central</li>
+                            </ul>
+                            
+                            <h4>Organelas Celulares e suas Funções</h4>
+                            <p><strong>Núcleo:</strong> Contém o material genético (DNA) e controla as atividades celulares</p>
+                            <p><strong>Mitocôndrias:</strong> Produção de energia (respiração celular)</p>
+                            <p><strong>Cloroplastos:</strong> Fotossíntese (apenas em células vegetais)</p>
+                            <p><strong>Retículo Endoplasmático:</strong> Síntese de proteínas (RER) e lipídios (REL)</p>
+                            <p><strong>Complexo de Golgi:</strong> Processamento, empacotamento e distribuição de substâncias</p>
+                            <p><strong>Lisossomos:</strong> Digestão intracelular</p>
+                            <p><strong>Ribossomos:</strong> Síntese de proteínas</p>
+                            <p><strong>Vacúolos:</strong> Armazenamento e controle osmótico</p>
+                            
+                            <h4>Membrana Plasmática</h4>
+                            <p><strong>Composição:</strong> Bicamada lipídica com proteínas inseridas</p>
+                            <p><strong>Funções:</strong> Barreira seletiva, reconhecimento celular, transporte</p>
+                            <p><strong>Transporte Passivo:</strong> Difusão simples, facilitada e osmose (sem gasto de energia)</p>
+                            <p><strong>Transporte Ativo:</strong> Bomba de sódio-potássio, endocitose, exocitose (com gasto de energia)</p>
+                            
+                            <h4>Divisão Celular</h4>
+                            <p><strong>Mitose:</strong> Divisão equacional - produz células idênticas para crescimento e reparo</p>
+                            <p><strong>Meiose:</strong> Divisão reducional - produz gametas com variabilidade genética</p>
+                            <p><strong>Ciclo Celular:</strong> Interfase (G1, S, G2) + Fase mitótica (prófase, metáfase, anáfase, telófase)</p>
+                            
+                            <h4>Técnicas de Estudo</h4>
+                            <p><strong>Microscopia Óptica:</strong> Ampliação até 1000x, observação de células vivas</p>
+                            <p><strong>Microscopia Eletrônica:</strong> Ampliação até 1.000.000x, maior resolução</p>
+                            <p><strong>Coloração:</strong> Técnicas para destacar estruturas específicas</p>
+                            <p><strong>Fracionamento Celular:</strong> Separação de organelas por centrifugação</p>
+                            <p><strong>Cultura de Tecidos:</strong> Crescimento de células em meio artificial</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Fisiologia Humana -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="fisiologiaCard">
+                    <h3>Fisiologia Humana</h3>
+                    <p class="preview-text">Análise dos sistemas do corpo humano: circulatório, respiratório, digestório e nervoso.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/fisiologia.avif" alt="Fisiologia Humana" class="card-image">
+                        <div class="expanded-text">
+                            <h4>O que é Fisiologia Humana?</h4>
+                            <p>A Fisiologia Humana é a ciência que estuda as funções e os mecanismos de trabalho dos sistemas do corpo humano. Ela investiga como os diferentes órgãos e tecidos interagem para manter a homeostase - o equilíbrio interno necessário para a vida - e como o corpo responde a diferentes estímulos e condições.</p>
+                            
+                            <h4>Sistema Circulatório</h4>
+                            <ul>
+                                <li><strong>Coração:</strong> Bomba muscular com quatro câmaras (2 átrios + 2 ventrículos)</li>
+                                <li><strong>Vasos Sanguíneos:</strong> Artérias, veias e capilares</li>
+                                <li><strong>Sangue:</strong> Plasma (55%) e elementos figurados (45% - hemácias, leucócitos, plaquetas)</li>
+                                <li><strong>Circulação:</strong> Pulmonar (coração-pulmões) e sistêmica (coração-corpo)</li>
+                                <li><strong>Pressão Arterial:</strong> Força do sangue contra as paredes arteriais</li>
+                            </ul>
+                            
+                            <h4>Sistema Respiratório</h4>
+                            <p><strong>Vias Aéreas:</strong> Fossas nasais, faringe, laringe, traqueia, brônquios</p>
+                            <p><strong>Pulmões:</strong> Órgãos esponjosos com alvéolos para trocas gasosas</p>
+                            <p><strong>Ventilação:</strong> Inspiração (entrada de ar) e expiração (saída de ar)</p>
+                            <p><strong>Hematose:</strong> Troca de O₂ e CO₂ entre alvéolos e capilares sanguíneos</p>
+                            <p><strong>Controle Nervoso:</strong> Centro respiratório no bulbo raquidiano</p>
+                            
+                            <h4>Sistema Digestório</h4>
+                            <p><strong>Trato Digestório:</strong> Boca, faringe, esôfago, estômago, intestinos (delgado e grosso)</p>
+                            <p><strong>Órgãos Anexos:</strong> Glândulas salivares, fígado, pâncreas, vesícula biliar</p>
+                            <p><strong>Processos:</strong> Ingestão, digestão (mecânica e química), absorção, eliminação</p>
+                            <p><strong>Enzimas Digestivas:</strong> Amilase, pepsina, tripsina, lipase, etc.</p>
+                            <p><strong>Absorção:</strong> Principalmente no intestino delgado (vilosidades intestinais)</p>
+                            
+                            <h4>Sistema Nervoso</h4>
+                            <p><strong>SNC (Sistema Nervoso Central):</strong> Cérebro e medula espinhal</p>
+                            <p><strong>SNP (Sistema Nervoso Periférico):</strong> Nervos cranianos e espinhais</p>
+                            <p><strong>Neurônios:</strong> Células especializadas em conduzir impulsos nervosos</p>
+                            <p><strong>Sinapses:</strong> Comunicação entre neurônios através de neurotransmissores</p>
+                            <p><strong>Divisões Funcionais:</strong> Somático (voluntário) e autônomo (involuntário)</p>
+                            
+                            <h4>Integração dos Sistemas</h4>
+                            <p><strong>Homeostase:</strong> Manutenção do equilíbrio interno através de mecanismos de feedback</p>
+                            <p><strong>Exercício Físico:</strong> Respostas coordenadas dos sistemas cardiovascular, respiratório e muscular</p>
+                            <p><strong>Alimentação:</strong> Ativação coordenada dos sistemas digestório, circulatório e endócrino</p>
+                            <p><strong>Estresse:</strong> Respostas do sistema nervoso simpático e eixo HHA (hipotálamo-hipófise-adrenal)</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+
+            <!-- Card Expansível - Genética -->
+            <div class="trabalho-link expandable-card">
+                <div class="trabalho" id="geneticaCard">
+                    <h3>Genética e Hereditariedade</h3>
+                    <p class="preview-text">Pesquisa sobre padrões de herança genética e construção de heredogramas familiares.</p>
+                    
+                    <div class="expanded-content">
+                        <img src="../img/hereditariedade.webp" alt="Genética" class="card-image">
+                        <div class="expanded-text">
+                            <h4>Fundamentos da Genética</h4>
+                            <p>A Genética é a ciência que estuda a hereditariedade e a variação dos caracteres hereditários. Desenvolvida a partir dos trabalhos de Gregor Mendel no século XIX, ela explica como as características são transmitidas de geração para geração e como a variação genética surge e se mantém nas populações.</p>
+                            
+                            <h4>Conceitos Básicos</h4>
+                            <ul>
+                                <li><strong>Gene:</strong> Unidade fundamental da hereditariedade</li>
+                                <li><strong>Alelo:</strong> Versões alternativas de um gene</li>
+                                <li><strong>Genótipo:</strong> Constituição genética do indivíduo</li>
+                                <li><strong>Fenótipo:</strong> Características observáveis resultantes da interação genótipo-ambiente</li>
+                                <li><strong>Homozigoto:</strong> Indivíduo com dois alelos iguais para um gene</li>
+                                <li><strong>Heterozigoto:</strong> Indivíduo com dois alelos diferentes para um gene</li>
+                            </ul>
+                            
+                            <h4>Leis de Mendel</h4>
+                            <p><strong>1ª Lei (Segregação dos Fatores):</strong> Os fatores (genes) se separam na formação dos gametas</p>
+                            <p><strong>2ª Lei (Distribuição Independente):</strong> Diferentes genes segregam independentemente</p>
+                            <p><strong>Terminologia:</strong> Geração P (parental), F1 (primeira geração filial), F2 (segunda geração filial)</p>
+                            <p><strong>Exemplo Clássico:</strong> Cruzamento de ervilhas com sementes lisas e rugosas</p>
+                            
+                            <h4>Padrões de Herança</h4>
+                            <p><strong>Dominância Completa:</strong> Fenótipo do heterozigoto igual ao homozigoto dominante</p>
+                            <p><strong>Codominância:</strong> Ambos os alelos se expressam no heterozigoto (ex: grupo sanguíneo AB)</p>
+                            <p><strong>Dominância Incompleta:</strong> Fenótipo intermediário no heterozigoto</p>
+                            <p><strong>Herança Ligada ao Sexo:</strong> Genes localizados nos cromossomos sexuais (ex: daltonismo, hemofilia)</p>
+                            <p><strong>Herança Quantitativa:</strong> Características influenciadas por múltiplos genes (ex: altura, cor da pele)</p>
+                            
+                            <h4>Heredogramas (Árvores Genealógicas)</h4>
+                            <p><strong>Símbolos:</strong> Quadrado (masculino), círculo (feminino), losango (sexo não especificado)</p>
+                            <p><strong>Linhas:</strong> Horizontal (casal), vertical (descendência), diagonal (falecido)</p>
+                            <p><strong>Preenchimento:</strong> Símbolo preenchido = indivíduo afetado pela condição</p>
+                            <p><strong>Análise:</strong> Identificação de padrões de herança (autossômica/ligada ao sexo, dominante/recessiva)</p>
+                            
+                            <h4>Avanços na Genética Moderna</h4>
+                            <p><strong>Engenharia Genética:</strong> Manipulação direta do DNA (terapia gênica, organismos transgênicos)</p>
+                            <p><strong>Projeto Genoma:</strong> Mapeamento completo do DNA humano</p>
+                            <p><strong>Medicina Personalizada:</strong> Tratamentos baseados no perfil genético individual</p>
+                            <p><strong>Genealogia Genética:</strong> Testes de DNA para ancestralidade e parentesco</p>
+                            <p><strong>Bioética:</strong> Discussões sobre clonagem, edição genética e privacidade genética</p>
+                        </div>
+                    </div>
+                    
+                    <button class="expand-btn" onclick="toggleCard(event)">Ver mais</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Portfólio - Desenvolvido por Arthur Molina</p>
+    </footer>
+
+    <script src="../Script/script.js"></script>
+</body>
+</html>
